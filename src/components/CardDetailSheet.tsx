@@ -152,7 +152,7 @@ export function CardDetailSheet({
             <button
               type="button"
               onClick={() => onEdit(card)}
-              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-ink-50 py-3 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-100 active:scale-[0.99]"
+              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-brand-blue py-3 text-sm font-medium text-white transition-colors hover:bg-brand-blue-600 active:scale-[0.99]"
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
                 <path d="M12 20h9" />

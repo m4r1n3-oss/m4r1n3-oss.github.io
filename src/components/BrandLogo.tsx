@@ -1,57 +1,40 @@
 import type { Brand } from '../lib/types'
+import { BRAND_LABEL } from '../lib/brands'
 
 interface BrandLogoProps {
   brand: Brand
   className?: string
 }
 
-/** 外部画像に依存しない、CSS で描くブランドロゴ */
-export function BrandLogo({ brand, className = '' }: BrandLogoProps) {
-  const base = `inline-flex items-center justify-center overflow-hidden rounded-md ${className}`
+const FILE: Record<Brand, string | null> = {
+  visa: 'visa.svg',
+  mastercard: 'mastercard.svg',
+  jcb: 'jcb.svg',
+  amex: 'amex.svg',
+  diners: 'diners.svg',
+  other: null,
+}
 
-  switch (brand) {
-    case 'visa':
-      return (
-        <div className={`${base} bg-white`}>
-          <span className="text-[11px] font-extrabold italic tracking-tighter text-[#1a1f71]">
-            VISA
-          </span>
-        </div>
-      )
-    case 'mastercard':
-      return (
-        <div className={`${base} bg-ink-900`}>
-          <div className="flex items-center">
-            <span className="block h-3.5 w-3.5 rounded-full bg-[#eb001b]" />
-            <span className="-ml-1.5 block h-3.5 w-3.5 rounded-full bg-[#f79e1b] mix-blend-screen" />
-          </div>
-        </div>
-      )
-    case 'jcb':
-      return (
-        <div className={`${base} gap-[2px] bg-white`}>
-          <span className="block h-3.5 w-1 rounded-sm bg-[#0e4c96]" />
-          <span className="block h-3.5 w-1 rounded-sm bg-[#e50012]" />
-          <span className="block h-3.5 w-1 rounded-sm bg-[#009b3a]" />
-        </div>
-      )
-    case 'amex':
-      return (
-        <div className={`${base} bg-[#006fcf]`}>
-          <span className="text-[9px] font-bold tracking-tight text-ink-50">AMEX</span>
-        </div>
-      )
-    case 'diners':
-      return (
-        <div className={`${base} bg-[#0079be]`}>
-          <span className="text-[7px] font-bold text-ink-50">DINERS</span>
-        </div>
-      )
-    default:
-      return (
-        <div className={`${base} bg-ink-700`}>
-          <span className="text-[8px] font-medium text-ink-100">CARD</span>
-        </div>
-      )
+/** 公式系のブランドカードSVG（public/brands）。未知ブランドは汎用カード */
+export function BrandLogo({ brand, className = '' }: BrandLogoProps) {
+  const file = FILE[brand]
+
+  if (file) {
+    return (
+      <img
+        src={`${import.meta.env.BASE_URL}brands/${file}`}
+        alt={BRAND_LABEL[brand]}
+        loading="lazy"
+        className={`inline-block rounded-[3px] object-cover ring-1 ring-ink-100/10 ${className}`}
+      />
+    )
   }
+
+  return (
+    <div
+      className={`inline-flex items-center justify-center rounded-[3px] bg-ink-800 text-ink-400 ring-1 ring-ink-100/10 ${className}`}
+    >
+      <span className="text-[8px] font-medium">CARD</span>
+    </div>
+  )
 }

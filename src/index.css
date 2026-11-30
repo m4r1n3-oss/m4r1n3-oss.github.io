@@ -6,20 +6,28 @@
 
   --color-ink-950: #ffffff;
   --color-ink-900: #ffffff;
-  --color-ink-850: #f1f4f8;
-  --color-ink-800: #e3e9f0;
-  --color-ink-700: #c2cfdb;
-  --color-ink-600: #94a6b8;
-  --color-ink-500: #74899f;
-  --color-ink-400: #5b6f86;
-  --color-ink-300: #3d5064;
-  --color-ink-200: #2b3a4c;
-  --color-ink-100: #16212f;
-  --color-ink-50: #0b1220;
+  --color-ink-850: #eff3f8;
+  --color-ink-800: #e0e8f1;
+  --color-ink-700: #c4d2e0;
+  --color-ink-600: #99abc0;
+  --color-ink-500: #6d8198;
+  --color-ink-400: #54687f;
+  --color-ink-300: #3a4d63;
+  --color-ink-200: #26374c;
+  --color-ink-100: #162238;
+  --color-ink-50: #0e1730;
 
   --color-steel-500: #5b7c9e;
   --color-steel-400: #7d9dbb;
   --color-steel-300: #9db9d2;
+
+  --color-brand-blue: #0070d0;
+  --color-brand-blue-600: #0060b4;
+  --color-brand-red: #e80018;
+  --color-brand-red-600: #c4001a;
+  --color-brand-orange: #f8a018;
+  --color-brand-orange-700: #b45309;
+  --color-brand-navy: #182070;
 }
 
 :root {

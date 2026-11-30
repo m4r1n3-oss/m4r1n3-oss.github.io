@@ -130,7 +130,7 @@ export function Main({ onSignOut, userEmail }: MainProps) {
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="検索"
-                className="w-full rounded-lg border border-ink-100/10 bg-ink-850/70 py-2.5 pl-9 pr-3 text-sm text-ink-50 outline-none transition-colors placeholder:text-ink-400 focus:border-steel-400/60 focus:ring-2 focus:ring-steel-400/20"
+                className="w-full rounded-lg border border-ink-100/10 bg-ink-850/70 py-2.5 pl-9 pr-3 text-sm text-ink-50 outline-none transition-colors placeholder:text-ink-400 focus:border-brand-blue/50 focus:ring-2 focus:ring-brand-blue/20"
               />
             </div>
             <select
@@ -152,7 +152,7 @@ export function Main({ onSignOut, userEmail }: MainProps) {
                 setEditingCard(null)
                 setFormOpen(true)
               }}
-              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-ink-50 py-2.5 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-100 active:scale-[0.99]"
+              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-brand-blue py-2.5 text-sm font-medium text-white transition-colors hover:bg-brand-blue-600 active:scale-[0.99]"
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
                 <path d="M12 5v14M5 12h14" />

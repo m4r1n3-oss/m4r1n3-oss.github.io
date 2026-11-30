@@ -13,7 +13,7 @@ interface CardFormProps {
 }
 
 const inputClass =
-  'w-full rounded-lg border border-ink-100/10 bg-ink-900/60 px-3 py-2.5 text-sm text-ink-50 outline-none transition-colors focus:border-steel-400/60 focus:ring-2 focus:ring-steel-400/20'
+  'w-full rounded-lg border border-ink-100/10 bg-ink-900/60 px-3 py-2.5 text-sm text-ink-50 outline-none transition-colors focus:border-brand-blue/50 focus:ring-2 focus:ring-brand-blue/20'
 const labelClass = 'mb-1 block text-xs text-ink-300'
 
 export function CardForm({ initial, onClose, onSubmit }: CardFormProps) {
@@ -206,7 +206,7 @@ export function CardForm({ initial, onClose, onSubmit }: CardFormProps) {
           <button
             type="submit"
             disabled={saving}
-            className="flex-1 rounded-lg bg-ink-50 py-3 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-100 active:scale-[0.99] disabled:opacity-60"
+            className="flex-1 rounded-lg bg-brand-blue py-3 text-sm font-medium text-white transition-colors hover:bg-brand-blue-600 active:scale-[0.99] disabled:opacity-60"
           >
             {saving ? '保存中…' : '保存'}
           </button>

@@ -38,8 +38,8 @@ export function Login({ onSignIn, onSignUp }: LoginProps) {
     <div className="flex min-h-svh items-center justify-center bg-ink-900 px-5 py-10">
       <div className="w-full max-w-sm">
         <div className="mb-8 text-center">
-          <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-xl bg-ink-800 ring-1 ring-ink-100/10">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3d5064" strokeWidth="1.5">
+          <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-xl bg-brand-blue/10 ring-1 ring-brand-blue/20">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0070d0" strokeWidth="1.5">
               <rect x="2" y="5" width="20" height="14" rx="2.5" />
               <path d="M2 10h20" />
             </svg>
@@ -60,7 +60,7 @@ export function Login({ onSignIn, onSignUp }: LoginProps) {
               autoComplete="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full rounded-lg border border-ink-100/10 bg-ink-900/60 px-3 py-2.5 text-sm text-ink-50 outline-none transition-colors focus:border-steel-400/60 focus:ring-2 focus:ring-steel-400/20"
+              className="w-full rounded-lg border border-ink-100/10 bg-ink-900/60 px-3 py-2.5 text-sm text-ink-50 outline-none transition-colors focus:border-brand-blue/50 focus:ring-2 focus:ring-brand-blue/20"
               placeholder="you@example.com"
             />
           </div>
@@ -73,7 +73,7 @@ export function Login({ onSignIn, onSignUp }: LoginProps) {
               autoComplete={mode === 'signin' ? 'current-password' : 'new-password'}
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full rounded-lg border border-ink-100/10 bg-ink-900/60 px-3 py-2.5 text-sm text-ink-50 outline-none transition-colors focus:border-steel-400/60 focus:ring-2 focus:ring-steel-400/20"
+              className="w-full rounded-lg border border-ink-100/10 bg-ink-900/60 px-3 py-2.5 text-sm text-ink-50 outline-none transition-colors focus:border-brand-blue/50 focus:ring-2 focus:ring-brand-blue/20"
               placeholder="6文字以上"
             />
           </div>
@@ -88,7 +88,7 @@ export function Login({ onSignIn, onSignUp }: LoginProps) {
           <button
             type="submit"
             disabled={submitting}
-            className="w-full rounded-lg bg-ink-50 py-2.5 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-100 active:scale-[0.99] disabled:opacity-60"
+            className="w-full rounded-lg bg-brand-blue py-2.5 text-sm font-medium text-white transition-colors hover:bg-brand-blue-600 active:scale-[0.99] disabled:opacity-60"
           >
             {submitting ? '処理中…' : mode === 'signin' ? 'ログイン' : '新規登録'}
           </button>

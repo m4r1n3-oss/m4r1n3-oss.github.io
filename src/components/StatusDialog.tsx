@@ -61,7 +61,7 @@ export function StatusDialog({ currentStatus, onClose, onSubmit }: StatusDialogP
                 onClick={() => setSelected(opt.value)}
                 className={`flex items-center justify-between rounded-lg px-4 py-3 text-left text-sm ring-1 transition-colors ${
                   active
-                    ? 'bg-ink-800 text-ink-50 ring-steel-400/50'
+                    ? 'bg-brand-blue/10 text-ink-50 ring-brand-blue/50'
                     : 'bg-ink-900/50 text-ink-200 ring-ink-100/5 hover:bg-ink-850'
                 }`}
               >
@@ -83,7 +83,7 @@ export function StatusDialog({ currentStatus, onClose, onSubmit }: StatusDialogP
             onChange={(e) => setNote(e.target.value)}
             rows={2}
             placeholder="例: 電話で利用停止を確認"
-            className="w-full resize-none rounded-lg border border-ink-100/10 bg-ink-900/60 px-3 py-2.5 text-sm text-ink-50 outline-none transition-colors focus:border-steel-400/60 focus:ring-2 focus:ring-steel-400/20"
+            className="w-full resize-none rounded-lg border border-ink-100/10 bg-ink-900/60 px-3 py-2.5 text-sm text-ink-50 outline-none transition-colors focus:border-brand-blue/50 focus:ring-2 focus:ring-brand-blue/20"
           />
         </div>
 
@@ -103,7 +103,7 @@ export function StatusDialog({ currentStatus, onClose, onSubmit }: StatusDialogP
             type="button"
             onClick={handleSubmit}
             disabled={saving || !selected}
-            className="flex-1 rounded-lg bg-ink-50 py-3 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-100 active:scale-[0.99] disabled:opacity-60"
+            className="flex-1 rounded-lg bg-brand-blue py-3 text-sm font-medium text-white transition-colors hover:bg-brand-blue-600 active:scale-[0.99] disabled:opacity-60"
           >
             {saving ? '更新中…' : '更新'}
           </button>

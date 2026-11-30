@@ -103,7 +103,7 @@ export function ImportDialog({ existingCards, onClose, onImport }: ImportDialogP
               <button
                 type="button"
                 onClick={onClose}
-                className="mt-6 rounded-lg bg-ink-50 px-6 py-2.5 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-100"
+                className="mt-6 rounded-lg bg-brand-blue px-6 py-2.5 text-sm font-medium text-white transition-colors hover:bg-brand-blue-600"
               >
                 閉じる
               </button>
@@ -144,7 +144,7 @@ export function ImportDialog({ existingCards, onClose, onImport }: ImportDialogP
                     setResult(null)
                     setFileName(null)
                   }}
-                  className="shrink-0 text-xs text-steel-300 hover:text-ink-50"
+                  className="shrink-0 text-xs text-brand-blue hover:text-brand-blue-600"
                 >
                   別のファイル
                 </button>
@@ -201,7 +201,7 @@ export function ImportDialog({ existingCards, onClose, onImport }: ImportDialogP
                       </p>
                     </div>
                     {rec.warnings.length > 0 && (
-                      <span className="inline-flex shrink-0 items-center gap-1 rounded bg-amber-500/10 px-1.5 py-0.5 text-[10px] tabular-nums text-amber-700">
+                      <span className="inline-flex shrink-0 items-center gap-1 rounded bg-brand-orange/15 px-1.5 py-0.5 text-[10px] tabular-nums text-brand-orange-700">
                         <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden>
                           <path d="M12 9v4" />
                           <path d="M12 17h.01" />
@@ -227,7 +227,7 @@ export function ImportDialog({ existingCards, onClose, onImport }: ImportDialogP
               type="button"
               onClick={handleImport}
               disabled={importing || !analysis?.inputs.length}
-              className="w-full rounded-lg bg-ink-50 py-3 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-100 active:scale-[0.99] disabled:opacity-60"
+              className="w-full rounded-lg bg-brand-blue py-3 text-sm font-medium text-white transition-colors hover:bg-brand-blue-600 active:scale-[0.99] disabled:opacity-60"
             >
               {importing ? 'インポート中…' : `${analysis?.unique ?? 0}件を取り込む`}
             </button>
@@ -243,7 +243,7 @@ function Stat({ label, value, tone }: { label: string; value: number; tone: 'eme
     tone === 'emerald'
       ? 'text-emerald-700'
       : tone === 'amber'
-        ? 'text-amber-700'
+        ? 'text-brand-orange-700'
         : 'text-rose-700'
   return (
     <div className="rounded-lg bg-ink-900/50 px-2 py-2 text-center ring-1 ring-ink-100/5">
@@ -267,7 +267,7 @@ function ModeButton({
       type="button"
       onClick={onClick}
       className={`flex-1 rounded-lg py-1.5 text-xs font-medium transition-colors ${
-        active ? 'bg-ink-50 text-ink-850' : 'bg-ink-800 text-ink-200 hover:bg-ink-700'
+        active ? 'bg-brand-blue text-white' : 'bg-ink-800 text-ink-200 hover:bg-ink-700'
       }`}
     >
       {children}

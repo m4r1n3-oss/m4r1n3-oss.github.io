@@ -14,7 +14,7 @@ export function CardTile({ card, onClick }: CardTileProps) {
     status === 'expired'
       ? 'text-rose-700'
       : status === 'soon'
-        ? 'text-amber-700'
+        ? 'text-brand-orange-700'
         : 'text-ink-300'
 
   return (

@@ -125,3 +125,5 @@ External Order ID: 12529631
 ## クレジット
 
 UI の整理に [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)) を使用（CC BY 4.0）。スキルは `.opencode/skills/unslop` に同梱。
+
+ブランドロゴ（`public/brands/*.svg`）は [svg-credit-card-payment-icons](https://github.com/aaronfagan/svg-credit-card-payment-icons) を使用。
