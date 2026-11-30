@@ -12,9 +12,9 @@ export function CardTile({ card, onClick }: CardTileProps) {
   const status = expiryStatus(card.expiry_month, card.expiry_year)
   const expiryClass =
     status === 'expired'
-      ? 'text-rose-300'
+      ? 'text-rose-700'
       : status === 'soon'
-        ? 'text-amber-300'
+        ? 'text-amber-700'
         : 'text-ink-300'
 
   return (

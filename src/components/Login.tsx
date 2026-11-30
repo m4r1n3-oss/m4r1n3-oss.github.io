@@ -39,7 +39,7 @@ export function Login({ onSignIn, onSignUp }: LoginProps) {
       <div className="w-full max-w-sm">
         <div className="mb-8 text-center">
           <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-xl bg-ink-800 ring-1 ring-ink-100/10">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#cbd5e1" strokeWidth="1.5">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3d5064" strokeWidth="1.5">
               <rect x="2" y="5" width="20" height="14" rx="2.5" />
               <path d="M2 10h20" />
             </svg>
@@ -79,16 +79,16 @@ export function Login({ onSignIn, onSignUp }: LoginProps) {
           </div>
 
           {error && (
-            <p className="rounded-lg bg-rose-500/10 px-3 py-2 text-xs text-rose-300">{error}</p>
+            <p className="rounded-lg bg-rose-500/10 px-3 py-2 text-xs text-rose-700">{error}</p>
           )}
           {message && (
-            <p className="rounded-lg bg-emerald-500/10 px-3 py-2 text-xs text-emerald-300">{message}</p>
+            <p className="rounded-lg bg-emerald-500/10 px-3 py-2 text-xs text-emerald-700">{message}</p>
           )}
 
           <button
             type="submit"
             disabled={submitting}
-            className="w-full rounded-lg bg-ink-50 py-2.5 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-50 active:scale-[0.99] disabled:opacity-60"
+            className="w-full rounded-lg bg-ink-50 py-2.5 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-100 active:scale-[0.99] disabled:opacity-60"
           >
             {submitting ? '処理中…' : mode === 'signin' ? 'ログイン' : '新規登録'}
           </button>

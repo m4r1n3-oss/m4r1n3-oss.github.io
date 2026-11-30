@@ -191,7 +191,7 @@ export function CardForm({ initial, onClose, onSubmit }: CardFormProps) {
           </div>
 
           {error && (
-            <p className="rounded-lg bg-rose-500/10 px-3 py-2 text-xs text-rose-300">{error}</p>
+            <p className="rounded-lg bg-rose-500/10 px-3 py-2 text-xs text-rose-700">{error}</p>
           )}
         </div>
 
@@ -206,7 +206,7 @@ export function CardForm({ initial, onClose, onSubmit }: CardFormProps) {
           <button
             type="submit"
             disabled={saving}
-            className="flex-1 rounded-lg bg-ink-50 py-3 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-50 active:scale-[0.99] disabled:opacity-60"
+            className="flex-1 rounded-lg bg-ink-50 py-3 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-100 active:scale-[0.99] disabled:opacity-60"
           >
             {saving ? '保存中…' : '保存'}
           </button>

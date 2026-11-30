@@ -90,8 +90,8 @@ export function ImportDialog({ existingCards, onClose, onImport }: ImportDialogP
         <div className="flex-1 overflow-y-auto px-5 py-4">
           {summary ? (
             <div className="py-8 text-center">
-              <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-emerald-500/15 ring-1 ring-emerald-400/30">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" strokeWidth="1.6">
+              <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-emerald-500/15 ring-1 ring-emerald-600/25">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#16a34a" strokeWidth="1.6">
                   <path d="M20 6 9 17l-5-5" />
                 </svg>
               </div>
@@ -103,7 +103,7 @@ export function ImportDialog({ existingCards, onClose, onImport }: ImportDialogP
               <button
                 type="button"
                 onClick={onClose}
-                className="mt-6 rounded-lg bg-ink-50 px-6 py-2.5 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-50"
+                className="mt-6 rounded-lg bg-ink-50 px-6 py-2.5 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-100"
               >
                 閉じる
               </button>
@@ -111,7 +111,7 @@ export function ImportDialog({ existingCards, onClose, onImport }: ImportDialogP
           ) : !result ? (
             <div className="space-y-4">
               <label className="flex cursor-pointer flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed border-ink-100/15 bg-ink-900/40 px-4 py-10 text-center transition-colors hover:border-ink-300/40 hover:bg-ink-900/60">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#cbd5e1" strokeWidth="1.5">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3d5064" strokeWidth="1.5">
                   <path d="M12 16V4" />
                   <path d="m7 9 5-5 5 5" />
                   <path d="M20 16v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2" />
@@ -172,9 +172,9 @@ export function ImportDialog({ existingCards, onClose, onImport }: ImportDialogP
               )}
 
               {result.errors.length > 0 && (
-                <div className="rounded-xl bg-rose-500/10 p-3 ring-1 ring-rose-400/20">
-                  <p className="mb-1.5 text-xs font-medium text-rose-200">取り込めない行</p>
-                  <ul className="space-y-1 text-[11px] text-rose-200/90">
+                <div className="rounded-xl bg-rose-500/10 p-3 ring-1 ring-rose-600/25">
+                  <p className="mb-1.5 text-xs font-medium text-rose-700">取り込めない行</p>
+                  <ul className="space-y-1 text-[11px] text-rose-700/90">
                     {result.errors.map((e, i) => (
                       <li key={i}>
                         行 {e.line}: {e.message}
@@ -201,7 +201,7 @@ export function ImportDialog({ existingCards, onClose, onImport }: ImportDialogP
                       </p>
                     </div>
                     {rec.warnings.length > 0 && (
-                      <span className="inline-flex shrink-0 items-center gap-1 rounded bg-amber-500/10 px-1.5 py-0.5 text-[10px] tabular-nums text-amber-300">
+                      <span className="inline-flex shrink-0 items-center gap-1 rounded bg-amber-500/10 px-1.5 py-0.5 text-[10px] tabular-nums text-amber-700">
                         <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden>
                           <path d="M12 9v4" />
                           <path d="M12 17h.01" />
@@ -217,7 +217,7 @@ export function ImportDialog({ existingCards, onClose, onImport }: ImportDialogP
           )}
 
           {error && (
-            <p className="mt-3 rounded-lg bg-rose-500/10 px-3 py-2 text-xs text-rose-300">{error}</p>
+            <p className="mt-3 rounded-lg bg-rose-500/10 px-3 py-2 text-xs text-rose-700">{error}</p>
           )}
         </div>
 
@@ -227,7 +227,7 @@ export function ImportDialog({ existingCards, onClose, onImport }: ImportDialogP
               type="button"
               onClick={handleImport}
               disabled={importing || !analysis?.inputs.length}
-              className="w-full rounded-lg bg-ink-50 py-3 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-50 active:scale-[0.99] disabled:opacity-60"
+              className="w-full rounded-lg bg-ink-50 py-3 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-100 active:scale-[0.99] disabled:opacity-60"
             >
               {importing ? 'インポート中…' : `${analysis?.unique ?? 0}件を取り込む`}
             </button>
@@ -241,10 +241,10 @@ export function ImportDialog({ existingCards, onClose, onImport }: ImportDialogP
 function Stat({ label, value, tone }: { label: string; value: number; tone: 'emerald' | 'amber' | 'rose' }) {
   const toneClass =
     tone === 'emerald'
-      ? 'text-emerald-300'
+      ? 'text-emerald-700'
       : tone === 'amber'
-        ? 'text-amber-300'
-        : 'text-rose-300'
+        ? 'text-amber-700'
+        : 'text-rose-700'
   return (
     <div className="rounded-lg bg-ink-900/50 px-2 py-2 text-center ring-1 ring-ink-100/5">
       <p className={`text-lg font-medium tabular-nums ${toneClass}`}>{value}</p>

@@ -152,7 +152,7 @@ export function CardDetailSheet({
             <button
               type="button"
               onClick={() => onEdit(card)}
-              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-ink-50 py-3 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-50 active:scale-[0.99]"
+              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-ink-50 py-3 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-100 active:scale-[0.99]"
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
                 <path d="M12 20h9" />
@@ -163,15 +163,15 @@ export function CardDetailSheet({
             <button
               type="button"
               onClick={() => setConfirming(true)}
-              className="flex items-center justify-center gap-2 rounded-lg bg-ink-800 px-4 py-3 text-sm font-medium text-rose-300 ring-1 ring-ink-100/10 transition-colors hover:bg-ink-700 active:scale-[0.99]"
+              className="flex items-center justify-center gap-2 rounded-lg bg-ink-800 px-4 py-3 text-sm font-medium text-rose-700 ring-1 ring-ink-100/10 transition-colors hover:bg-ink-700 active:scale-[0.99]"
             >
               削除
             </button>
           </div>
 
           {confirming && (
-            <div className="mt-3 rounded-xl bg-rose-500/10 p-3 ring-1 ring-rose-400/20">
-              <p className="mb-2 text-xs text-rose-200">このカードを削除しますか？この操作は取り消せません。</p>
+            <div className="mt-3 rounded-xl bg-rose-500/10 p-3 ring-1 ring-rose-600/25">
+              <p className="mb-2 text-xs text-rose-700">このカードを削除しますか？この操作は取り消せません。</p>
               <div className="flex gap-2">
                 <button
                   type="button"

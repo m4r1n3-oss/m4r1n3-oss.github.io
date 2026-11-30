@@ -88,7 +88,7 @@ export function StatusDialog({ currentStatus, onClose, onSubmit }: StatusDialogP
         </div>
 
         {error && (
-          <p className="mt-3 rounded-lg bg-rose-500/10 px-3 py-2 text-xs text-rose-300">{error}</p>
+          <p className="mt-3 rounded-lg bg-rose-500/10 px-3 py-2 text-xs text-rose-700">{error}</p>
         )}
 
         <div className="mt-5 flex gap-3">
@@ -103,7 +103,7 @@ export function StatusDialog({ currentStatus, onClose, onSubmit }: StatusDialogP
             type="button"
             onClick={handleSubmit}
             disabled={saving || !selected}
-            className="flex-1 rounded-lg bg-ink-50 py-3 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-50 active:scale-[0.99] disabled:opacity-60"
+            className="flex-1 rounded-lg bg-ink-50 py-3 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-100 active:scale-[0.99] disabled:opacity-60"
           >
             {saving ? '更新中…' : '更新'}
           </button>

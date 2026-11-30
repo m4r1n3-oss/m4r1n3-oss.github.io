@@ -7,7 +7,7 @@ export function SetupNotice() {
           Supabase の接続情報が設定されていません。プロジェクト直下に <code className="rounded bg-ink-800 px-1.5 py-0.5">.env</code>{' '}
           を作成し、以下の値を設定してください。
         </p>
-        <pre className="overflow-x-auto rounded-xl bg-ink-900/80 p-4 text-xs text-emerald-300 ring-1 ring-ink-100/5">{`VITE_SUPABASE_URL=https://xxxx.supabase.co
+        <pre className="overflow-x-auto rounded-xl bg-ink-900/80 p-4 text-xs text-emerald-700 ring-1 ring-ink-100/5">{`VITE_SUPABASE_URL=https://xxxx.supabase.co
 VITE_SUPABASE_ANON_KEY=eyJhbGciOi...`}</pre>
         <ol className="list-decimal space-y-1 pl-5 text-sm text-ink-200">
           <li>Supabase でプロジェクトを作成</li>

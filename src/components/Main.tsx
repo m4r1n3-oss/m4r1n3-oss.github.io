@@ -152,7 +152,7 @@ export function Main({ onSignOut, userEmail }: MainProps) {
                 setEditingCard(null)
                 setFormOpen(true)
               }}
-              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-ink-50 py-2.5 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-50 active:scale-[0.99]"
+              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-ink-50 py-2.5 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-100 active:scale-[0.99]"
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
                 <path d="M12 5v14M5 12h14" />
@@ -177,7 +177,7 @@ export function Main({ onSignOut, userEmail }: MainProps) {
 
       <main className="mx-auto max-w-2xl px-4 py-4">
         {error && (
-          <div className="mb-3 rounded-xl bg-rose-500/10 px-4 py-3 text-xs text-rose-300 ring-1 ring-rose-400/20">
+          <div className="mb-3 rounded-xl bg-rose-500/10 px-4 py-3 text-xs text-rose-700 ring-1 ring-rose-600/25">
             {error}
           </div>
         )}

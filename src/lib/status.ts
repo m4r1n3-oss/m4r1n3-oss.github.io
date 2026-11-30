@@ -65,10 +65,10 @@ export const STATUS_TONE: Record<CardStatus, StatusTone> = {
 }
 
 export const STATUS_BADGE_CLASS: Record<StatusTone, string> = {
-  green: 'text-emerald-300 bg-emerald-500/10 ring-emerald-400/30',
-  yellow: 'text-yellow-300 bg-yellow-500/10 ring-yellow-400/30',
-  red: 'text-rose-300 bg-rose-500/10 ring-rose-400/30',
-  gray: 'text-ink-200 bg-ink-500/10 ring-ink-400/25',
+  green: 'text-emerald-700 bg-emerald-500/10 ring-emerald-600/25',
+  yellow: 'text-amber-700 bg-amber-500/10 ring-amber-600/25',
+  red: 'text-rose-700 bg-rose-500/10 ring-rose-600/25',
+  gray: 'text-ink-400 bg-ink-500/10 ring-ink-400/25',
 }
 
 /** 並び順の優先度（小さいほど上位） */

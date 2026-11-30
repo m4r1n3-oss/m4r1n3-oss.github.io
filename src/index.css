@@ -4,18 +4,18 @@
   --font-sans: 'Hiragino Sans', 'Noto Sans JP', system-ui, -apple-system, 'Segoe UI', Roboto,
     sans-serif;
 
-  --color-ink-950: #070c14;
-  --color-ink-900: #0b1220;
-  --color-ink-850: #101a28;
-  --color-ink-800: #16212f;
-  --color-ink-700: #1f2c3c;
-  --color-ink-600: #2b3a4c;
-  --color-ink-500: #3d5064;
+  --color-ink-950: #ffffff;
+  --color-ink-900: #ffffff;
+  --color-ink-850: #f1f4f8;
+  --color-ink-800: #e3e9f0;
+  --color-ink-700: #c2cfdb;
+  --color-ink-600: #94a6b8;
+  --color-ink-500: #74899f;
   --color-ink-400: #5b6f86;
-  --color-ink-300: #8296aa;
-  --color-ink-200: #a7b6c4;
-  --color-ink-100: #cdd9e3;
-  --color-ink-50: #e8eef4;
+  --color-ink-300: #3d5064;
+  --color-ink-200: #2b3a4c;
+  --color-ink-100: #16212f;
+  --color-ink-50: #0b1220;
 
   --color-steel-500: #5b7c9e;
   --color-steel-400: #7d9dbb;
@@ -33,8 +33,8 @@ html {
 body {
   margin: 0;
   min-height: 100svh;
-  background-color: #0b1220;
-  color: #e8eef4;
+  background-color: #ffffff;
+  color: #0b1220;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -61,7 +61,7 @@ body {
   height: 8px;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(232, 238, 244, 0.12);
+  background: rgba(11, 18, 32, 0.18);
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-track {
