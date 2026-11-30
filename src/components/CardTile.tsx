@@ -21,11 +21,12 @@ export function CardTile({ card, onClick }: CardTileProps) {
     <button
       type="button"
       onClick={onClick}
-      className="grid w-full grid-cols-[7rem_2.25rem_minmax(0,1fr)_auto] items-center gap-2 overflow-hidden rounded-lg bg-ink-850 px-3 py-3 text-left ring-1 ring-ink-100/10 transition-colors hover:bg-ink-800 hover:ring-ink-100/20 active:scale-[0.99]"
+      className="grid w-full grid-cols-[5.5rem_2.25rem_minmax(0,1fr)_auto] items-center gap-2 overflow-hidden rounded-lg bg-ink-850 px-3 py-3 text-left ring-1 ring-ink-100/10 transition-colors hover:bg-ink-800 hover:ring-ink-100/20 active:scale-[0.99]"
     >
       <StatusBadge
         status={card.card_status}
         checkedAt={card.status_checked_at}
+        showDate={false}
         className="w-full justify-center"
       />
 
