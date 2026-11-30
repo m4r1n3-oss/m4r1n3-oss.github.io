@@ -35,37 +35,37 @@ export function Login({ onSignIn, onSignUp }: LoginProps) {
   }
 
   return (
-    <div className="flex min-h-svh items-center justify-center bg-slate-950 px-5 py-10">
+    <div className="flex min-h-svh items-center justify-center bg-ink-900 px-5 py-10">
       <div className="w-full max-w-sm">
         <div className="mb-8 text-center">
-          <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-xl bg-slate-800 ring-1 ring-white/10">
+          <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-xl bg-ink-800 ring-1 ring-ink-100/10">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#cbd5e1" strokeWidth="1.5">
               <rect x="2" y="5" width="20" height="14" rx="2.5" />
               <path d="M2 10h20" />
             </svg>
           </div>
-          <h1 className="text-xl font-medium text-white">カード管理</h1>
-          <p className="mt-1 text-sm text-slate-400">社内クレジットカードの管理ツール</p>
+          <h1 className="text-xl font-medium text-ink-50">カード管理</h1>
+          <p className="mt-1 text-sm text-ink-300">社内クレジットカードの管理ツール</p>
         </div>
 
         <form
           onSubmit={handleSubmit}
-          className="space-y-3 rounded-2xl bg-slate-900/70 p-5 ring-1 ring-white/10 backdrop-blur"
+          className="space-y-3 rounded-2xl bg-ink-850/70 p-5 ring-1 ring-ink-100/10 backdrop-blur"
         >
           <div>
-            <label className="mb-1 block text-xs text-slate-400">メールアドレス</label>
+            <label className="mb-1 block text-xs text-ink-300">メールアドレス</label>
             <input
               type="email"
               required
               autoComplete="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full rounded-lg border border-white/10 bg-slate-950/60 px-3 py-2.5 text-sm text-white outline-none transition-colors focus:border-slate-400/60 focus:ring-2 focus:ring-slate-400/15"
+              className="w-full rounded-lg border border-ink-100/10 bg-ink-900/60 px-3 py-2.5 text-sm text-ink-50 outline-none transition-colors focus:border-steel-400/60 focus:ring-2 focus:ring-steel-400/20"
               placeholder="you@example.com"
             />
           </div>
           <div>
-            <label className="mb-1 block text-xs text-slate-400">パスワード</label>
+            <label className="mb-1 block text-xs text-ink-300">パスワード</label>
             <input
               type="password"
               required
@@ -73,7 +73,7 @@ export function Login({ onSignIn, onSignUp }: LoginProps) {
               autoComplete={mode === 'signin' ? 'current-password' : 'new-password'}
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full rounded-lg border border-white/10 bg-slate-950/60 px-3 py-2.5 text-sm text-white outline-none transition-colors focus:border-slate-400/60 focus:ring-2 focus:ring-slate-400/15"
+              className="w-full rounded-lg border border-ink-100/10 bg-ink-900/60 px-3 py-2.5 text-sm text-ink-50 outline-none transition-colors focus:border-steel-400/60 focus:ring-2 focus:ring-steel-400/20"
               placeholder="6文字以上"
             />
           </div>
@@ -88,7 +88,7 @@ export function Login({ onSignIn, onSignUp }: LoginProps) {
           <button
             type="submit"
             disabled={submitting}
-            className="w-full rounded-lg bg-slate-100 py-2.5 text-sm font-medium text-slate-900 transition-colors hover:bg-white active:scale-[0.99] disabled:opacity-60"
+            className="w-full rounded-lg bg-ink-50 py-2.5 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-50 active:scale-[0.99] disabled:opacity-60"
           >
             {submitting ? '処理中…' : mode === 'signin' ? 'ログイン' : '新規登録'}
           </button>
@@ -100,7 +100,7 @@ export function Login({ onSignIn, onSignUp }: LoginProps) {
               setError(null)
               setMessage(null)
             }}
-            className="w-full py-1 text-center text-xs text-slate-400 transition-colors hover:text-slate-200"
+            className="w-full py-1 text-center text-xs text-ink-300 transition-colors hover:text-ink-100"
           >
             {mode === 'signin' ? 'アカウントをお持ちでない方はこちら' : 'ログインへ戻る'}
           </button>

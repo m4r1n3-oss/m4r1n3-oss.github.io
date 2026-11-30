@@ -94,20 +94,20 @@ export function Main({ onSignOut, userEmail }: MainProps) {
   }
 
   return (
-    <div className="min-h-svh bg-[#0b0d14] pb-10">
-      <header className="sticky top-0 z-20 border-b border-white/5 bg-[#0b0d14]/90 backdrop-blur">
+    <div className="min-h-svh bg-ink-900 pb-10">
+      <header className="sticky top-0 z-20 border-b border-ink-100/5 bg-ink-900/90 backdrop-blur">
         <div className="mx-auto max-w-2xl px-4 pb-3 pt-4">
           <div className="mb-3 flex items-start justify-between">
             <div className="min-w-0">
-              <h1 className="text-lg font-medium text-white">カード管理</h1>
-              <p className="truncate text-xs text-slate-500">
+              <h1 className="text-lg font-medium text-ink-50">カード管理</h1>
+              <p className="truncate text-xs text-ink-400">
                 <span className="tabular-nums">{cards.length}</span>枚 ・ {userEmail ?? 'ログイン中'}
               </p>
             </div>
             <button
               type="button"
               onClick={() => void onSignOut()}
-              className="flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs text-slate-400 transition-colors hover:bg-white/5 hover:text-slate-200"
+              className="flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs text-ink-300 transition-colors hover:bg-ink-50/5 hover:text-ink-100"
             >
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
                 <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
@@ -120,7 +120,7 @@ export function Main({ onSignOut, userEmail }: MainProps) {
 
           <div className="flex gap-2">
             <div className="relative flex-1">
-              <span className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-slate-500">
+              <span className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-ink-400">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
                   <circle cx="11" cy="11" r="7" />
                   <path d="m21 21-4.3-4.3" />
@@ -130,13 +130,13 @@ export function Main({ onSignOut, userEmail }: MainProps) {
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="検索"
-                className="w-full rounded-lg border border-white/10 bg-slate-900/70 py-2.5 pl-9 pr-3 text-sm text-white outline-none transition-colors placeholder:text-slate-500 focus:border-slate-400/60 focus:ring-2 focus:ring-slate-400/15"
+                className="w-full rounded-lg border border-ink-100/10 bg-ink-850/70 py-2.5 pl-9 pr-3 text-sm text-ink-50 outline-none transition-colors placeholder:text-ink-400 focus:border-steel-400/60 focus:ring-2 focus:ring-steel-400/20"
               />
             </div>
             <select
               value={sort}
               onChange={(e) => setSort(e.target.value as SortKey)}
-              className="rounded-lg border border-white/10 bg-slate-900/70 px-2 text-xs text-slate-300 outline-none"
+              className="rounded-lg border border-ink-100/10 bg-ink-850/70 px-2 text-xs text-ink-200 outline-none"
             >
               <option value="status">ステータス順</option>
               <option value="newest">新しい順</option>
@@ -152,7 +152,7 @@ export function Main({ onSignOut, userEmail }: MainProps) {
                 setEditingCard(null)
                 setFormOpen(true)
               }}
-              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-slate-100 py-2.5 text-sm font-medium text-slate-900 transition-colors hover:bg-white active:scale-[0.99]"
+              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-ink-50 py-2.5 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-50 active:scale-[0.99]"
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
                 <path d="M12 5v14M5 12h14" />
@@ -162,7 +162,7 @@ export function Main({ onSignOut, userEmail }: MainProps) {
             <button
               type="button"
               onClick={() => setImportOpen(true)}
-              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-slate-800 py-2.5 text-sm font-medium text-slate-200 ring-1 ring-white/10 transition-colors hover:bg-slate-700 active:scale-[0.99]"
+              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-ink-800 py-2.5 text-sm font-medium text-ink-100 ring-1 ring-ink-100/10 transition-colors hover:bg-ink-700 active:scale-[0.99]"
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
                 <path d="M12 16V4" />
@@ -184,15 +184,15 @@ export function Main({ onSignOut, userEmail }: MainProps) {
 
         {loading ? (
           <div className="flex items-center justify-center py-20">
-            <div className="h-7 w-7 animate-spin rounded-full border-2 border-slate-700 border-t-slate-300" />
+            <div className="h-7 w-7 animate-spin rounded-full border-2 border-ink-700 border-t-ink-200" />
           </div>
         ) : filtered.length === 0 ? (
           <div className="py-20 text-center">
-            <p className="text-sm text-slate-400">
+            <p className="text-sm text-ink-300">
               {cards.length === 0 ? 'カードがまだありません' : '条件に一致するカードがありません'}
             </p>
             {cards.length === 0 && (
-              <p className="mt-1 text-xs text-slate-600">
+              <p className="mt-1 text-xs text-ink-600">
                 「インポート」で txt を取り込むか、「追加」から登録してください
               </p>
             )}

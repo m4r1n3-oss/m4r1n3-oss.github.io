@@ -68,7 +68,7 @@ export const STATUS_BADGE_CLASS: Record<StatusTone, string> = {
   green: 'text-emerald-300 bg-emerald-500/10 ring-emerald-400/30',
   yellow: 'text-yellow-300 bg-yellow-500/10 ring-yellow-400/30',
   red: 'text-rose-300 bg-rose-500/10 ring-rose-400/30',
-  gray: 'text-slate-300 bg-slate-500/10 ring-slate-400/25',
+  gray: 'text-ink-200 bg-ink-500/10 ring-ink-400/25',
 }
 
 /** 並び順の優先度（小さいほど上位） */

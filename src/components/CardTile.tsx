@@ -15,13 +15,13 @@ export function CardTile({ card, onClick }: CardTileProps) {
       ? 'text-rose-300'
       : status === 'soon'
         ? 'text-amber-300'
-        : 'text-slate-400'
+        : 'text-ink-300'
 
   return (
     <button
       type="button"
       onClick={onClick}
-      className="grid w-full grid-cols-[7rem_2.25rem_minmax(0,1fr)_auto] items-center gap-2 overflow-hidden rounded-lg bg-slate-900 px-3 py-3 text-left ring-1 ring-white/10 transition-colors hover:bg-slate-800/70 hover:ring-white/20 active:scale-[0.99]"
+      className="grid w-full grid-cols-[7rem_2.25rem_minmax(0,1fr)_auto] items-center gap-2 overflow-hidden rounded-lg bg-ink-850 px-3 py-3 text-left ring-1 ring-ink-100/10 transition-colors hover:bg-ink-800 hover:ring-ink-100/20 active:scale-[0.99]"
     >
       <StatusBadge
         status={card.card_status}
@@ -31,7 +31,7 @@ export function CardTile({ card, onClick }: CardTileProps) {
 
       <BrandLogo brand={card.brand} className="h-6 w-9 shrink-0" />
 
-      <span className="truncate whitespace-nowrap font-mono text-[13px] tracking-wide text-slate-100 tabular-nums">
+      <span className="truncate whitespace-nowrap font-mono text-[13px] tracking-wide text-ink-50 tabular-nums">
         {maskCardNumber(card.card_no)}
       </span>
 

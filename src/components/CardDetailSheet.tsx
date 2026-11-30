@@ -45,17 +45,17 @@ export function CardDetailSheet({
   return (
     <div className="fixed inset-0 z-50">
       <div className="absolute inset-0 bg-black/60 backdrop-blur-sm" onClick={onClose} />
-      <div className="sheet-panel absolute inset-x-0 bottom-0 max-h-[92svh] overflow-y-auto rounded-t-3xl bg-slate-900 pb-8 shadow-2xl ring-1 ring-white/10">
-        <div className="sticky top-0 z-10 bg-slate-900/95 px-5 pb-3 pt-3 backdrop-blur">
-          <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-white/15" />
+      <div className="sheet-panel absolute inset-x-0 bottom-0 max-h-[92svh] overflow-y-auto rounded-t-3xl bg-ink-850 pb-8 shadow-2xl ring-1 ring-ink-100/10">
+        <div className="sticky top-0 z-10 bg-ink-850/95 px-5 pb-3 pt-3 backdrop-blur">
+          <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-ink-50/15" />
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
               <BrandLogo brand={card.brand} className="h-8 w-12" />
               <div>
-                <p className="font-mono text-sm tracking-wide text-slate-100 tabular-nums">
+                <p className="font-mono text-sm tracking-wide text-ink-50 tabular-nums">
                   {maskCardNumber(card.card_no)}
                 </p>
-                <p className="text-xs text-slate-400">
+                <p className="text-xs text-ink-300">
                   有効期限 {formatExpiry(card.expiry_month, card.expiry_year)}
                 </p>
               </div>
@@ -63,7 +63,7 @@ export function CardDetailSheet({
             <button
               type="button"
               onClick={onClose}
-              className="rounded-full p-2 text-slate-400 transition-colors hover:bg-white/10 hover:text-white"
+              className="rounded-full p-2 text-ink-300 transition-colors hover:bg-ink-50/10 hover:text-ink-50"
               aria-label="閉じる"
             >
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
@@ -74,9 +74,9 @@ export function CardDetailSheet({
         </div>
 
         <div className="px-5">
-          <div className="mt-2 flex items-center justify-between rounded-xl bg-slate-950/50 px-4 py-3 ring-1 ring-white/5">
+          <div className="mt-2 flex items-center justify-between rounded-xl bg-ink-900/50 px-4 py-3 ring-1 ring-ink-100/5">
             <div>
-              <p className="text-[11px] text-slate-500">カードステータス</p>
+              <p className="text-[11px] text-ink-400">カードステータス</p>
               <div className="mt-1">
                 <StatusBadge status={card.card_status} checkedAt={card.status_checked_at} />
               </div>
@@ -84,13 +84,13 @@ export function CardDetailSheet({
             <button
               type="button"
               onClick={() => setStatusOpen(true)}
-              className="rounded-lg bg-slate-800 px-3 py-2 text-xs font-medium text-slate-100 ring-1 ring-white/10 transition-colors hover:bg-slate-700 active:scale-95"
+              className="rounded-lg bg-ink-800 px-3 py-2 text-xs font-medium text-ink-50 ring-1 ring-ink-100/10 transition-colors hover:bg-ink-700 active:scale-95"
             >
               ステータス変更
             </button>
           </div>
 
-          <div className="mt-4 rounded-xl bg-slate-950/50 px-4 ring-1 ring-white/5">
+          <div className="mt-4 rounded-xl bg-ink-900/50 px-4 ring-1 ring-ink-100/5">
             <SensitiveRow
               label="カード番号"
               value={card.card_no}
@@ -105,7 +105,7 @@ export function CardDetailSheet({
             <DetailRow label="メモ" value={card.memo} />
           </div>
 
-          <div className="mt-4 rounded-xl bg-slate-950/50 px-4 ring-1 ring-white/5">
+          <div className="mt-4 rounded-xl bg-ink-900/50 px-4 ring-1 ring-ink-100/5">
             <DetailRow label="ブランド" value={card.brand} />
             <DetailRow label="取引ステータス" value={card.status} />
             <DetailRow label="発行会社" value={card.issuer} />
@@ -119,27 +119,27 @@ export function CardDetailSheet({
             <DetailRow label="登録日時" value={formatDateTime(card.created_at)} />
           </div>
 
-          <div className="mt-4 rounded-xl bg-slate-950/50 px-4 py-3 ring-1 ring-white/5">
+          <div className="mt-4 rounded-xl bg-ink-900/50 px-4 py-3 ring-1 ring-ink-100/5">
             <div className="mb-2 flex items-center justify-between">
-              <p className="text-xs font-medium text-slate-300">ステータス履歴</p>
-              <span className="text-[10px] text-slate-500">{history.length}件</span>
+              <p className="text-xs font-medium text-ink-200">ステータス履歴</p>
+              <span className="text-[10px] text-ink-400">{history.length}件</span>
             </div>
             {historyLoading ? (
-              <p className="py-2 text-xs text-slate-500">読み込み中…</p>
+              <p className="py-2 text-xs text-ink-400">読み込み中…</p>
             ) : history.length === 0 ? (
-              <p className="py-2 text-xs text-slate-500">まだ変更履歴はありません</p>
+              <p className="py-2 text-xs text-ink-400">まだ変更履歴はありません</p>
             ) : (
               <div className="space-y-2">
                 {history.map((h) => (
                   <div
                     key={h.id}
-                    className="flex items-start justify-between gap-3 rounded-lg bg-slate-900/60 px-3 py-2 ring-1 ring-white/5"
+                    className="flex items-start justify-between gap-3 rounded-lg bg-ink-850/60 px-3 py-2 ring-1 ring-ink-100/5"
                   >
                     <div className="min-w-0">
                       <StatusBadge status={h.status} checkedAt={h.checked_at} />
-                      {h.note && <p className="mt-1 text-[11px] text-slate-400">{h.note}</p>}
+                      {h.note && <p className="mt-1 text-[11px] text-ink-300">{h.note}</p>}
                     </div>
-                    <span className="shrink-0 text-[10px] text-slate-500">
+                    <span className="shrink-0 text-[10px] text-ink-400">
                       {formatDateTime(h.created_at)}
                     </span>
                   </div>
@@ -152,7 +152,7 @@ export function CardDetailSheet({
             <button
               type="button"
               onClick={() => onEdit(card)}
-              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-slate-100 py-3 text-sm font-medium text-slate-900 transition-colors hover:bg-white active:scale-[0.99]"
+              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-ink-50 py-3 text-sm font-medium text-ink-850 transition-colors hover:bg-ink-50 active:scale-[0.99]"
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
                 <path d="M12 20h9" />
@@ -163,7 +163,7 @@ export function CardDetailSheet({
             <button
               type="button"
               onClick={() => setConfirming(true)}
-              className="flex items-center justify-center gap-2 rounded-lg bg-slate-800 px-4 py-3 text-sm font-medium text-rose-300 ring-1 ring-white/10 transition-colors hover:bg-slate-700 active:scale-[0.99]"
+              className="flex items-center justify-center gap-2 rounded-lg bg-ink-800 px-4 py-3 text-sm font-medium text-rose-300 ring-1 ring-ink-100/10 transition-colors hover:bg-ink-700 active:scale-[0.99]"
             >
               削除
             </button>
@@ -177,14 +177,14 @@ export function CardDetailSheet({
                   type="button"
                   onClick={handleDelete}
                   disabled={deleting}
-                  className="flex-1 rounded-lg bg-rose-500 py-2 text-xs font-medium text-white transition-colors hover:bg-rose-400 disabled:opacity-60"
+                  className="flex-1 rounded-lg bg-rose-500 py-2 text-xs font-medium text-ink-50 transition-colors hover:bg-rose-400 disabled:opacity-60"
                 >
                   {deleting ? '削除中…' : '削除する'}
                 </button>
                 <button
                   type="button"
                   onClick={() => setConfirming(false)}
-                  className="flex-1 rounded-lg bg-slate-700 py-2 text-xs font-medium text-slate-200"
+                  className="flex-1 rounded-lg bg-ink-700 py-2 text-xs font-medium text-ink-100"
                 >
                   キャンセル
                 </button>

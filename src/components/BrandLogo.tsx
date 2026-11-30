@@ -20,7 +20,7 @@ export function BrandLogo({ brand, className = '' }: BrandLogoProps) {
       )
     case 'mastercard':
       return (
-        <div className={`${base} bg-slate-950`}>
+        <div className={`${base} bg-ink-900`}>
           <div className="flex items-center">
             <span className="block h-3.5 w-3.5 rounded-full bg-[#eb001b]" />
             <span className="-ml-1.5 block h-3.5 w-3.5 rounded-full bg-[#f79e1b] mix-blend-screen" />
@@ -38,19 +38,19 @@ export function BrandLogo({ brand, className = '' }: BrandLogoProps) {
     case 'amex':
       return (
         <div className={`${base} bg-[#006fcf]`}>
-          <span className="text-[9px] font-bold tracking-tight text-white">AMEX</span>
+          <span className="text-[9px] font-bold tracking-tight text-ink-50">AMEX</span>
         </div>
       )
     case 'diners':
       return (
         <div className={`${base} bg-[#0079be]`}>
-          <span className="text-[7px] font-bold text-white">DINERS</span>
+          <span className="text-[7px] font-bold text-ink-50">DINERS</span>
         </div>
       )
     default:
       return (
-        <div className={`${base} bg-slate-700`}>
-          <span className="text-[8px] font-medium text-slate-200">CARD</span>
+        <div className={`${base} bg-ink-700`}>
+          <span className="text-[8px] font-medium text-ink-100">CARD</span>
         </div>
       )
   }
