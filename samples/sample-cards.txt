@@ -1,0 +1,774 @@
+1085209:
+External Order ID: 12541836
+4413642176116194|03/30|509|VISA|Louise Wall|soleilaime@gmail.com||3103849314|90004|CA|Los Angeles|521 N Gramercy Pl Ph 4|174.202.2.153|live|4.75|2026_11_22_US_IN_EE(ale***s)||UNITED STATES|US
+1085090:
+External Order ID: 12541432
+4413642106925532|05/31|475|VISA|Mary Ellen Smith|maryellensmith74@gmail.com||+6828458965723|19119|PA|PHILA|229 W UPSAL ST APT 409|97.125.44.200|live|3.24|2026_11_23_US_SE_TZ(kev***n)||UNITED STATES|US
+1082330:
+External Order ID: 12529631
+4413647400026010|03/28|072|VISA|Seth Ward|lance_lawson@yahoo.com||761-860-2281|98721|Utah|East Christopherland|731 Megan Parkways||live|2.64|2026_11_24_US_BR_IN(ofg***9)||UNITED STATES|US
+1082329:
+External Order ID: 12529630
+4413643652014176|11/31|081|VISA|lph Rivera|pageheather1935@gmail.com||233-595-7443|99701|AK|Fairbanks|1420 25th ave apt 1||live|2.64|2026_11_24_US_BR_IN(ofg***9)||UNITED STATES|US
+1082328:
+External Order ID: 12529629
+4413642112571254|03/30|338|VISA|Herbert Chan|brianna.webb92@gmail.com||9159292777|78260|TX|San Antonio|1907 Kerrisdale Dr|96.8.184.171|live|2.64|2026_11_24_US_SE_UY(pp***1)||UNITED STATES|US
+1082326:
+External Order ID: 12529618
+4122561008703080|11/27|906|VISA|陽向 川島|user130@gmail.com||042-395-1963|524-9197|秋田県|北真央村|89114 近藤Park|85.76.112.221|live|1.18|2026_11_10_US_GB_CA(No accurate billing)(kev***n)||JAPAN|JP
+1082325:
+External Order ID: 12529617
+4122561000863866|01/31|102|VISA|貞子 山岡|user967@gmail.com||010-716-9064|441-6644|千葉県|新響郡|99842 藤田Skyway|183.143.79.29|live|1.36|2026_11_19_US_GB_FR(No accurate billing)(kev***n)||JAPAN|JP
+1082191:
+External Order ID: 12529190
+4057430000567498|09/27|617|VISA|角谷 亮樹|ryou.kaku.theuo@gmail.com||07037909844|5770815|Hawaii|東大阪市金物町|6-1 セントラルヴィラ 202号室|138.64.166.179|live|2.04|2026_11_20_CO_CA_MX(Ace*****)||JAPAN|JP
+1080943:
+External Order ID: 12523157
+4297690268328905|12/28|742|VISA|Roberto Ayala|michaeld@gmail.com||+81 90 4342 5585|83501|ID|Lewiston|29061 Old Spiral Hwy||live|1.43|2026_11_23_TR_CA_GB(No accurate billing)(ofg***9)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+1080942:
+External Order ID: 12523156
+4297690095796241|12/26|402|VISA|Kelly Rose|jose_hall@yahoo.co.jp||090 3151 7619|020-0871|Iwate Prefecture|Morioka|976 Alfreda Green Apt. 635||live|1.43|2026_11_23_TR_CA_GB(No accurate billing)(ofg***9)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+1080941:
+External Order ID: 12523155
+4708010019436639|12/26|223|VISA|Whitney Lawrence|victoriaoneal93@outlook.jp||090 8899 3091|064-0919|Hokkaido Prefecture|Sapporo|656 Austin Street||live|1.43|2026_11_23_TR_CA_GB(No accurate billing)(ofg***9)|BANK OF CHINA|JAPAN|JP
+1080940:
+External Order ID: 12523154
+5210120280869547|09/30|503|MASTERCARD|Roy Burch|sbrown1992@outlook.jp||090 3885 1762|78640|TX|Kyle|100 Stageline Dr||live|1.43|2026_11_23_TR_CA_GB(No accurate billing)(ofg***9)|RAKUTEN CARD CO.,LTD.|JAPAN|JP
+1079492:
+External Order ID: 12516028
+376183632872008|12/26|8445|AMERICAN EXPRESS|kobayashi kouji|tck333esl.adx54@gmail.com||08054440920|257-0014|Florida|Hadano|Imaizumi614-13|60.34.194.34|live|0.96|2026_11_24_CO_CA_IT(Ace*****)|AMERICAN EXPRESS JAPAN (INFRASTRUCTURE)|JAPAN|JP
+1073151:
+External Order ID: 12484671
+5390332733342871|08/30|062|MASTERCARD|Amelie Mosciski|mekhi75@gmail.com||+1195064669705|68674-7247|Hillchester|Hillchester|66576 D'Amore Rapids||live|0.60|2026_11_23_IN_US_GB(No accurate billing)(dow***n)|WISE PAYMENTS JAPAN K K|JAPAN|JP
+1073148:
+External Order ID: 12484666
+4297690158271645|05/31|379|VISA|Zachary Reinger|halvorson.joe@rohan.net||+6079818299277|36287|Port Dayne|Port Dayne|77239 Trevor Stream Suite 584||live|0.78|2026_11_23_IN_US_GB(No accurate billing)(dow***n)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+1073147:
+External Order ID: 12484664
+4297690202230761|11/27|318|VISA|Krystina Ritchie|xwalker@ernser.com||+2604585182995|90136|Ziemannville|Ziemannville|96789 Ansley Island Apt. 520||live|0.78|2026_11_23_IN_US_GB(No accurate billing)(dow***n)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+1073145:
+External Order ID: 12484663
+4924535043528405|09/31|117|VISA|Rosalinda Cassin V|breitenberg.pete@gerhold.org||+7064140276327|47573-8957|Arnulfoton|Arnulfoton|93453 Rosa Mill Suite 286||live|0.60|2026_11_23_IN_US_GB(No accurate billing)(dow***n)||JAPAN|JP
+1073131:
+External Order ID: 12484641
+3541037742932017|09/27|452|JCB|George Edinger|edingergeorge60@gmail.com||157041298|17856|PA|New Columbia|113 Cedar Crest||live|1.43|2026_11_23_TR_CA_GB(No accurate billing)(ofg***9)||JAPAN|JP
+1073127:
+External Order ID: 12484636
+3541033564622208|02/29|183|JCB|Rebecca Martinez|aharmon53@outlook.jp||090 6967 9786|07932|NJ|Florham Park|310 Greenwood Avenue||live|1.43|2026_11_23_TR_CA_GB(No accurate billing)(ofg***9)||JAPAN|JP
+1073125:
+External Order ID: 12484634
+3541747004331050|04/28|662|JCB|Brian White|edixon1987@icloud.com||+81 90 1716 5789|91723|CA|Covina|558 E Cypress St Apt 29||live|1.43|2026_11_23_TR_CA_GB(No accurate billing)(ofg***9)||JAPAN|JP
+1072336:
+External Order ID: 12483277
+4413645994632235|03/32|965|VISA|Charlotte Jones|josegomezsurbina@gmail.com||18122236361|46222|Indiana|Brazil|722 S Leavitt St|172.56.250.64|live|4.27|2026_10_21_US_BR_UA(Dan***l)||UNITED STATES|US
+1072331:
+External Order ID: 12483219
+4413642186928174|03/30|632|VISA|louis lemen|llemen@hotmail.com||3104157199|90740|CA|seal beach|708 balboa drive|47.149.220.90|live|4.86|2026_11_19_US_GB_CA(zal***9)||UNITED STATES|US
+1072244:
+External Order ID: 12482708
+4413645972384155|07/31|237|VISA|Angel Nava Ortiz|angelnava37888@gmail.com||4066616506|59101|Montana|Billings|649 Washington St|2600:6c67:9e00:4993:cb9c:5fd0:da9a:f30b|live|3.20|2026_11_14_US_ES_IT(dow***n)||UNITED STATES|US
+1072241:
+External Order ID: 12482590
+5296531262551050|02/30|034|MASTERCARD|智子 北原|user276@gmail.com||089-071-9182|672-8050|新潟県|南紀子郡|10768 芽衣Turnpike|99.37.88.175|live|1.66|2026_11_19_US_GB_FR(No accurate billing)(kev***n)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+1072240:
+External Order ID: 12482589
+5129041914751002|06/29|241|MASTERCARD|実 冨田|user465@gmail.com||010-504-1766|225-6982|富山県|徳永区|25622 亜美Cove|39.180.231.242|live|1.66|2026_11_19_US_GB_FR(No accurate billing)(kev***n)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+1072235:
+External Order ID: 12482557
+4566536404461023|04/31|314|VISA|悠太 秋山|user845@gmail.com||030-944-0578|189-6587|高知県|恵子村|718 麻衣Branch|78.184.110.89|live|1.66|2026_11_19_US_GB_FR(No accurate billing)(kev***n)|MITSUBISHI UFJ FINANCIAL GROUP, INC.|JAPAN|JP
+1072217:
+External Order ID: 12482505
+4413642125842593|08/31|997|VISA|Stephen Neer|stephenneer68531@hotmail.com||6304705292|60134|IL|Geneva|3270 Larrabee Drive||live|3.70|2026_11_18_US_BR_GB(Cha***k)||UNITED STATES|US
+1072211:
+External Order ID: 12482492
+4413645923292622|04/32|448|VISA|Lisa Brown|brown.valerie@gmail.com||(218) 427-7381|20735|MD|Clinton|12903 Blackwater Terrace||live|4.00|2026_11_21_US_MY_FR(ofg***9)||UNITED STATES|US
+1068742:
+External Order ID: 12461437
+5415038500111339|05/29|925|MASTERCARD|太一 長岡|user267@gmail.com||098-273-9130|454-9220|沖縄県|大森区|191 芳子Valleys|28.101.80.55|live|1.51|2026_11_19_US_GB_FR(No accurate billing)(kev***n)|RAKUTEN BANK, LTD.|JAPAN|JP
+1068731:
+External Order ID: 12461356
+4539090103150499|02/30|347|VISA|理恵 小谷|user169@gmail.com||011-812-6555|490-2226|福島県|陸斗村|5966 小森Court|198.107.47.39|live|1.51|2026_11_19_US_GB_FR(No accurate billing)(kev***n)||JAPAN|JP
+1068384:
+External Order ID: 12459373
+4297690253197869|04/27|800|VISA|Yadira Emard|swyman@dickinson.info||+1928249672413|04457|Meghanburgh|Meghanburgh|6796 Reinger Port Suite 226||live|1.62|2026_11_20_GB_IT_FR(No accurate billing)(dow***n)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+1068383:
+External Order ID: 12459372
+4986901129781018|05/27|011|VISA|悠真 樋口|user895@gmail.com||023-871-5680|637-8298|静岡県|河合村|082 牧野Lock|124.7.37.55|live|1.84|2026_11_19_US_GB_FR(No accurate billing)(kev***n)|MITSUBISHI UFJ FINANCIAL GROUP, INC.|JAPAN|JP
+1068241:
+External Order ID: 12458108
+5388911002148756|01/30|643|MASTERCARD|正 長沢|user964@gmail.com||050-211-1449|948-4309|東京都|小芽依郡|9717 悠希Terrace|101.233.214.105|live|1.18|2026_11_10_US_GB_CA(No accurate billing)(kev***n)|SBI SUMISHIN NET BANK, LTD.|JAPAN|JP
+1068234:
+External Order ID: 12458087
+4539090004215714|01/31|734|VISA|友美 竹田|user813@gmail.com||047-237-3764|504-1279|兵庫県|凛区|85043 智子Junctions|113.37.69.173|live|1.18|2026_11_10_US_GB_CA(No accurate billing)(kev***n)||JAPAN|JP
+1068232:
+External Order ID: 12458084
+5296052999861183|02/27|833|MASTERCARD|翔太 坂口|user636@gmail.com||013-351-8653|695-8404|東京都|新井村|434 正子Shoal|155.174.187.223|live|1.42|2026_11_10_US_GB_CA(No accurate billing)(kev***n)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+1068200:
+External Order ID: 12457575
+4980118106813260|09/27|350|VISA|光 児玉|user503@gmail.com||070-614-2770|415-7045|群馬県|結月市|6849 歩夢Squares|253.206.23.29|live|0.83|2026_11_11_US_GB_FR(No accurate billing)(kev***n)|SUMITOMO MITSUI CARD CO., LTD.|JAPAN|JP
+1068197:
+External Order ID: 12457557
+5116015172111039|10/28|488|MASTERCARD|美結 窪田|user638@gmail.com||059-663-8392|532-5691|福島県|南真央郡|1253 優斗Stream|20.51.195.51|live|0.83|2026_11_13_US_GB_FR(No accurate billing)(kev***n)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+1068196:
+External Order ID: 12457540
+5171135031341080|11/30|962|MASTERCARD|美代子 小野寺|user451@gmail.com||055-136-3816|247-4696|島根県|小莉子区|23575 長谷川Groves|102.30.51.24|live|0.83|2026_11_13_US_GB_FR(No accurate billing)(kev***n)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+1061412:
+External Order ID: 12427643
+4566530521821060|03/30|058|VISA|星野 _ 博正|ain.t-no-magic.1977-23@ezweb.ne.jp||09076132495|311-1526|茨城県|鉾田市半原|827-2|240f:61:5e71:1:9bda:ff5a:4bf1:eb5b|live|1.16|2026_11_16_JP_US_GB(No accurate billing)(tt1***9)|MITSUBISHI UFJ FINANCIAL GROUP, INC.|JAPAN|JP
+1061411:
+External Order ID: 12427639
+4980118027143177|12/30|511|VISA|木村愛 _ キムラアイ|kimuraai@mac.com||07092290538|7295723|広島県|庄原市西城町平子|604-8|240b:c020:601:a7c1:59da:c151:ead0:b510|live|1.16|2026_11_16_JP_US_GB(No accurate billing)(tt1***9)|SUMITOMO MITSUI CARD CO., LTD.|JAPAN|JP
+1061392:
+External Order ID: 12427406
+5415039500193095|02/30|142|MASTERCARD|康平 鎌田|user539@gmail.com||077-440-6997|570-5783|山梨県|幸子区|6804 石崎Summit|100.144.90.230|live|1.51|2026_11_19_US_GB_FR(No accurate billing)(kev***n)|RAKUTEN BANK, LTD.|JAPAN|JP
+1061388:
+External Order ID: 12427354
+4708870900147490|09/30|975|VISA|菜摘 島崎|user224@gmail.com||049-724-5703|163-6407|福島県|南明美町|479 荒川Run|6.46.122.123|live|1.51|2026_11_19_US_GB_FR(No accurate billing)(kev***n)||JAPAN|JP
+1061383:
+External Order ID: 12427329
+4539090604760051|05/31|562|VISA|亮太 矢島|user728@gmail.com||058-102-8275|296-8139|茨城県|小由美子郡|62016 沙織Isle|197.205.176.120|live|1.51|2026_11_19_US_GB_FR(No accurate billing)(kev***n)||JAPAN|JP
+1061381:
+External Order ID: 12427211
+4539090704001695|10/30|430|VISA|楓 及川|user213@gmail.com||023-783-4175|415-0234|愛知県|小稲垣村|60080 正子Harbor|58.14.157.9|live|1.51|2026_11_19_US_GB_FR(No accurate billing)(kev***n)||JAPAN|JP
+1050907:
+External Order ID: 12371267
+4708890302020541|11/29|277|VISA|Samart Erben|darkworld.19xx.xxy@icloud.com||090-2048-7639|266-0032|Chiba|Chiba|Midori Ward Oyuminochuo 8-31-20|133.106.198.138|live|1.07|2026_11_16_US_GB_IE(bt***9)||JAPAN|JP
+1046823:
+External Order ID: 12345483
+5279839303369841|06/28|095|MASTERCARD|Johnathan Stout|smith.kelly12@gmail.com||(552) 360-0495|01023|South Carolina|Wellshaven|432 Thompson Circles||live|1.02|2026_11_18_US_SE_BR(No accurate billing)(ofg***9)|DC CARD CO., LTD.|JAPAN|JP
+1042946:
+External Order ID: 12324773
+4897892012438451|10/30|867|VISA|浅田 _ 耕祐|asanoconcrete@yahoo.co.jp||090-9773-7822|7600033|香川県|高松市|丸の内6-9　アルファステイツ丸の内レジデンス703号|153.184.251.180|live|1.44|2026_11_16_JP_US_GB(No accurate billing)(tt1***9)|EPOS CARD CO., LTD.|JAPAN|JP
+1042944:
+External Order ID: 12324757
+4906602034157008|12/32|308|VISA|猪瀬友子 _ イノセトモコ|tomokoinose0901@gmail.com||08056426233|3190102|茨城県|小美玉市西郷地|1667-77|240f:61:9621:1:f6c7:afb8:7b56:a0d1|live|1.08|2026_11_16_JP_US_GB(No accurate billing)(tt1***9)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+1038642:
+External Order ID: 12292325
+4708812413029260|07/31|047|VISA|八田　麻美 _ ハッタ　アサミ|hatta.asami@gmail.com||09037461544|168-0062|東京都|杉並区方南|1-49-8 エメルハイツ方南2B|240b:c010:643:b899:4ddc:7a39:47f4:f0e7|live|1.08|2026_11_16_JP_US_GB(No accurate billing)(tt1***9)||JAPAN|JP
+1038641:
+External Order ID: 12292313
+4679255781772514|10/28|170|VISA|石川　めぐみ _ イシカワ　メグミ|meguchin.pooh3@gmail.com||09018767491|8611102|熊本県|合志市須屋|698-3|60.141.112.224|live|1.08|2026_11_16_JP_US_GB(No accurate billing)(tt1***9)|JAPAN NET BANK, LTD.|JAPAN|JP
+1038634:
+External Order ID: 12292195
+4708812817749497|12/31|035|VISA|竹中咲花 _ タケナカサクラ|geroppie562@gmail.com||08057629041|6650044|兵庫県|宝塚市末成町|19-46|59.169.22.182|live|1.08|2026_11_16_JP_US_GB(No accurate billing)(tt1***9)||JAPAN|JP
+1038273:
+External Order ID: 12289427
+376186299722002|11/27|2650|AMERICAN EXPRESS|石田一樹 _ イシダカズキ|i-6789fam@i.softbank.jp||08029052926|7310141|広島県|広島市安佐南区相田|4-8-36-6|60.111.105.44|live|1.44|2026_11_16_JP_US_GB(No accurate billing)(tt1***9)|AMERICAN EXPRESS JAPAN (INFRASTRUCTURE)|JAPAN|JP
+1038029:
+External Order ID: 12288729
+376187884241002|05/28|3125|AMERICAN EXPRESS|イチカワトオル _ イチカワトオル|toru11mk@yahoo.co.jp||08056238621|7110931|岡山県|倉敷市児島赤崎|2002/10/31|106.180.254.1|live|1.44|2026_11_16_JP_US_GB(No accurate billing)(tt1***9)|AMERICAN EXPRESS JAPAN (INFRASTRUCTURE)|JAPAN|JP
+1038007:
+External Order ID: 12288705
+376186159521007|10/27|2558|AMERICAN EXPRESS|増渕友子 _ マスブチトモコ|tomoko.m0316@gmail.com||2400113|2400113|神奈川県|三浦郡葉山町長柄|1642-422|42.145.206.54|live|1.44|2026_11_16_JP_US_GB(No accurate billing)(tt1***9)|AMERICAN EXPRESS JAPAN (INFRASTRUCTURE)|JAPAN|JP
+1038001:
+External Order ID: 12288698
+377857033907112|12/27|8455|AMERICAN EXPRESS|瀧　志穂子 _ タキシホコ|shihoko@lamitie-style.com||09091001552|2250024|神奈川県|横浜市青葉区市ヶ尾町|541-2. オクトス市ヶ尾3-106|2400:4051:ac1:0:d8c0:1920:e96b:e5b9|live|1.44|2026_11_16_JP_US_GB(No accurate billing)(tt1***9)||JAPAN|JP
+1037971:
+External Order ID: 12288612
+3541042867322051|11/31|959|JCB|野村康博 _ ノムラヤスヒロ|sugimotoya4@gmail.com||08089172968|2900037|千葉県|市原市飯沼|570-4|2400:4051:9382:d500:53e9:820b:c34a:cada|live|1.44|2026_11_16_JP_US_GB(No accurate billing)(tt1***9)||JAPAN|JP
+1035606:
+External Order ID: 12271625
+5415030003670705|01/31|540|MASTERCARD|翼 土田|user821@gmail.com||086-058-0432|261-6613|長崎県|堀内町|772 あゆみMill|251.104.78.11|live|0.76|2026_11_13_US_GB_FR(No accurate billing)(kev***n)|RAKUTEN BANK, LTD.|JAPAN|JP
+1035604:
+External Order ID: 12271591
+5210150170920274|04/28|047|MASTERCARD|Kaori Kii|ubrown@hotmail.com||+4406050549222|96309|Kutchfurt|Kutchfurt|2800:cd0:3163:f57b:1:0:cd82:bbf6||live|1.43|2026_11_14_GB_FR_ES(No accurate billing)(dow***n)|RAKUTEN CARD CO.,LTD.|JAPAN|JP
+1034969:
+External Order ID: 12267627
+5381180202003040|05/29|515|MASTERCARD|TAKESHI TANI|minyon194@gmail.com||+819071484842|1450067|大田区|大田区|雪が谷大塚23 11|60.135.108.161|live|1.19|2026_11_15_US_GB_IE(bt***9)|SBI SUMISHIN NET BANK, LTD.|JAPAN|JP
+1034968:
+External Order ID: 12267625
+4616760430863966|04/28|374|VISA|SHUHEI YAMAGUCHI|givesyouwings1@gmail.com||818097776480|166-0012|Suginamiku|Suginamiku|wada1-57-1   Fujimihaimu-Stou-305|133.201.141.192|live|1.19|2026_11_15_US_GB_IE(bt***9)||JAPAN|JP
+1033160:
+External Order ID: 12257358
+4708812703834601|08/30|437|VISA|Lisa Beasley|rwilson1917@icloud.com||+81 90 5151 2798|46342|Colorado|Lake Kristinville|44457 Scott Inlet||live|1.01|2026_11_14_GB_CA_TR(No accurate billing)(ofg***9)||JAPAN|JP
+1032280:
+External Order ID: 12251458
+4413645915215060|09/31|232|VISA|Alicia Anderson|davidgreen@yahoo.com||(720) 763-9592|90601|CA|WHITTIER|10618 CORDOBA CT||live|2.28|2026_11_14_US_SE_BR(ofg***9)||UNITED STATES|US
+1032279:
+External Order ID: 12251457
+4413645930925313|02/32|171|VISA|Anthony Apostol|Apostol.anthony@gmail.com||18582205268|18005|CA|San Diego|10855 penara st|70.95.25.101|live|2.88|2026_11_14_US(Ace*****)||UNITED STATES|US
+1032265:
+External Order ID: 12251399
+4413646564798844|05/29|420|VISA|Mark Dunbar|dess.clark14@gmail.com||2529087870|30309|GA|Atlanta|1820 Peachtree St NW Uni||live|1.80|2026_11_13_US_GB_BR(qua***u)||UNITED STATES|US
+1025513:
+External Order ID: 12214500
+4539090501736071|10/28|806|VISA|英樹 白石|user542@gmail.com||010-232-8427|691-6066|長崎県|小水谷区|5407 竹田Brooks|241.145.100.237|live|0.84|2026_11_11_US_GB_FR(No accurate billing)(kev***n)||JAPAN|JP
+1025338:
+External Order ID: 12212642
+4922250300124375|03/30|130|VISA|Roddrick holmes|hotroddy771@gmail.com||9012477443|38671|Mississippi|Southaven|7536 greenbrook pkwy||live|0.89|2026_11_08_ES_CA_AE(No accurate billing)(nul***n)|NANTO CARD SERVICE CO., LTD.|JAPAN|JP
+1025305:
+External Order ID: 12212335
+4616760796042874|07/28|078|VISA|YAMAMOTO KEIICHI|yoda.syuu1221@gmail.com||080-3571-9237|920-0061|金沢市|金沢市|問屋町1ー８５   (株)トスネット北陸|172.225.123.185|live|1.19|2026_11_11_US_GB_TR(bt***9)||JAPAN|JP
+1025298:
+External Order ID: 12212286
+4297710031231291|02/28|428|VISA|maryna bila|yuya2009418@docomo.ne.jp||09065602178|514-0111|津市一身田平野７０９|津市一身田平野７０９|Mie-prefecture Tsu-city  Issinden hirano 709   Azure Courte2 #2E|152.165.15.160|live|1.19|2026_11_12_US_GB_TR(bt***9)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+1025278:
+External Order ID: 12212090
+4413642148267364|02/30|152|VISA|Marguerite Fernandes|marguerite.fernandes@gmail.com||15102054893|94707|CA|Berkeley|742 Neilson St.|166.196.75.109|live|3.96|2026_11_11_US_AU_CA(tt1***9)||UNITED STATES|US
+1025239:
+External Order ID: 12211714
+4413642124604119|05/31|912|VISA|Khanh Marne|hightree51@gmail.com||7123011386|68067|NE|Walthill|3072 L Ave|174.215.240.118|live|3.60|2026_11_11_US_SE_VN(ech***n)||UNITED STATES|US
+1021769:
+External Order ID: 12197764
+379377692823003|05/29|3857|AMERICAN EXPRESS|morimoto keisuke|upurdy@skiles.com||+351910274645|7080113|Vendas novas|Vendas novas|NA2CBairroLizardo||live|2.70|2026_11_10_US_GB_CA(fz**3)||JAPAN|JP
+1021767:
+External Order ID: 12197748
+377788435134205|03/30|8711|AMERICAN EXPRESS|kazuki yoshimura|estella.green@gorczany.com||9996707584|97314|Mérida|Mérida|25 no. 867, Lote 10 x 108b y 110 Villa Jardín||live|2.70|2026_11_10_US_GB_CA(fz**3)|TAKASHIMAYA|JAPAN|JP
+1021725:
+External Order ID: 12197436
+5171130062311003|01/29|578|MASTERCARD|直子 金井|user886@gmail.com||055-772-4360|008-0444|沖縄県|北哲也郡|850 凛Vista|61.172.23.236|live|1.02|2026_11_11_US_GB_FR(No accurate billing)(kev***n)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+1021715:
+External Order ID: 12197281
+5208321100900181|07/30|029|MASTERCARD|実 金城|user990@gmail.com||088-299-1275|113-4987|山口県|啓子郡|6559 川端Junction|250.22.47.244|live|1.02|2026_11_11_US_GB_FR(No accurate billing)(kev***n)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+1021709:
+External Order ID: 12197146
+4980002459847366|04/28|774|VISA|Yuka Hasegawa|haseyu19@ybb.ne.jp||+81 080-5169-2894|432-8021|Hamamatsu-shi, Naka-ku|Hamamatsu-shi, Naka-ku|4 ChŌme 14 -11|118.104.140.94|live|1.19|2026_11_12_US_GB_TR(bt***9)|SUMITOMO MITSUI CARD CO., LTD.|JAPAN|JP
+1017968:
+External Order ID: 12174624
+4541200428860005|12/31|345|VISA|舞 松村|user480@gmail.com||021-092-5899|306-9146|埼玉県|北崇市|52667 越智Way|147.177.52.222|live|1.02|2026_11_11_US_GB_FR(No accurate billing)(kev***n)|CREDIT SAISON CO., LTD.|JAPAN|JP
+1017967:
+External Order ID: 12174622
+5208097519461003|04/30|063|MASTERCARD|学 筒井|user904@gmail.com||030-675-5554|533-7635|愛媛県|東正子区|06508 愛菜Islands|120.239.154.139|live|1.02|2026_11_11_US_GB_FR(No accurate billing)(kev***n)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+1017910:
+External Order ID: 12174372
+379377607284002|04/29|0246|AMERICAN EXPRESS|Sergio Garrido|ylind@vonrueden.com||3154151345|34434|MA|Citrus Springs|1281 West Shady Lane||live|3.56|2026_11_09_US_GB_JP(fz**3)||JAPAN|JP
+1017805:
+External Order ID: 12173858
+4566052617541619|05/28|075|VISA|一輝 及川|user175@gmail.com||082-309-9512|543-3829|愛知県|大健郡|304 正二Spurs|232.14.203.84|live|1.02|2026_11_11_US_GB_FR(No accurate billing)(kev***n)|MITSUBISHI UFJ FINANCIAL GROUP, INC.|JAPAN|JP
+1017804:
+External Order ID: 12173849
+4980002780829604|04/31|682|VISA|莉子 栗原|user381@gmail.com||047-428-8013|892-1071|大分県|北直子区|856 中野Parkways|227.85.215.239|live|1.02|2026_11_11_US_GB_FR(No accurate billing)(kev***n)|SUMITOMO MITSUI CARD CO., LTD.|JAPAN|JP
+1017796:
+External Order ID: 12173840
+5210160000426087|08/27|303|MASTERCARD|絵美 中西|user24@gmail.com||051-862-4036|184-8941|千葉県|大多田市|245 大村Highway|151.92.145.17|live|1.02|2026_11_11_US_GB_FR(No accurate billing)(kev***n)|RAKUTEN CARD CO.,LTD.|JAPAN|JP
+1011166:
+External Order ID: 12142025
+4534511085638008|05/29|599|VISA|智一 生田目|tomokazu225@i.softbank.jp||09091426229|1110035|東京都|台東区西浅草|2-22-2|36.241.142.195|live|1.80|2026_11_09_ZA_AE_SA(No accurate billing)(kev***n)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+1011163:
+External Order ID: 12142008
+5171133172161029|11/29|694|MASTERCARD|花織 榊|orkya24@gmail.com||09082436240|7201131|広島県|福山市|大字万能倉８６０-６|106.165.125.117|live|1.80|2026_11_09_ZA_AE_SA(No accurate billing)(kev***n)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+1011142:
+External Order ID: 12141856
+5210120060161511|12/27|878|MASTERCARD|Lesley B Hamby|lhamby90@gmail.com||8646340786|29627|SC|Belton|236 Murphy Rd||live|1.09|2026_11_09_US_IE_AE(No accurate billing)(ofg***9)|RAKUTEN CARD CO.,LTD.|JAPAN|JP
+1011015:
+External Order ID: 12140708
+4019240251896679|12/30|486|VISA|kimihiro okazaki|mikay062424@gmail.com||08074794737|9893122|宮城県|仙台市|青葉区 栗生 5810|126.223.168.33|live|1.94|2026_11_06_IN_IE_KR(Ale***n)|VANDLE CARD|JAPAN|JP
+1010648:
+External Order ID: 12138063
+376134639401002|07/27|3444|AMERICAN EXPRESS|Jennifer Carter|marymyers@yahoo.co.jp||090 0764 8019|882-8052|Okinawa|Okinawa|177 Meiji-dori||live|5.28|2026_11_08_US_TR_MY(ofg***9)|AMERICAN EXPRESS JAPAN (INFRASTRUCTURE)|JAPAN|JP
+1004945:
+External Order ID: 12108522
+4649679000129338|04/30|248|VISA|綾乃 遠藤|user526@gmail.com||047-810-7727|627-2901|青森県|小島区|9966 健一Turnpike|89.72.71.213|live|1.01|2026_11_08_US_GB_CA(No accurate billing)(kev***n)||JAPAN|JP
+1004938:
+External Order ID: 12108497
+4708810710754275|07/30|703|VISA|信子 中田|user669@gmail.com||026-916-9337|615-7236|広島県|小金沢郡|6080 坂井Forge|72.78.95.153|live|1.01|2026_11_08_US_GB_CA(No accurate billing)(kev***n)||JAPAN|JP
+1004919:
+External Order ID: 12108403
+4122561004962318|01/27|530|VISA|千代子 天野|user530@gmail.com||096-778-2379|212-5456|長野県|早川市|52164 達也Street|238.100.48.192|live|1.01|2026_11_08_US_GB_CA(No accurate billing)(kev***n)||JAPAN|JP
+1004911:
+External Order ID: 12108369
+5279250398494009|02/33|387|MASTERCARD|勉 田村|user277@gmail.com||057-025-0342|934-6245|長野県|東石井町|4955 詩織Turnpike|16.103.154.249|live|1.26|2026_11_08_US_GB_CA(No accurate billing)(kev***n)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+1004909:
+External Order ID: 12108360
+5208082170370172|09/27|043|MASTERCARD|美咲 齋藤|user774@gmail.com||018-222-3675|392-5647|茨城県|小千尋区|665 小西Harbors|24.173.122.175|live|1.26|2026_11_08_US_GB_CA(No accurate billing)(kev***n)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+1004901:
+External Order ID: 12108315
+5388911000256841|08/28|857|MASTERCARD|徹 堀川|user991@gmail.com||040-291-9854|663-5085|北海道|金井村|2878 雄太Estates|51.196.234.102|live|1.01|2026_11_08_US_GB_CA(No accurate billing)(kev***n)|SBI SUMISHIN NET BANK, LTD.|JAPAN|JP
+1004899:
+External Order ID: 12108311
+4980170191066007|01/28|359|VISA|海斗 永野|user778@gmail.com||042-814-2537|356-9558|福島県|心優町|68992 藤本Roads|28.236.72.145|live|1.26|2026_11_08_US_GB_CA(No accurate billing)(kev***n)|SUMITOMO MITSUI CARD CO., LTD.|JAPAN|JP
+1004897:
+External Order ID: 12108307
+4901210106382440|06/27|087|VISA|冨合　康夫 トミアイ　ヤスオ|jako49@hotmail.co.jp||9055495652|3591106|所沢市 東狭山ケ丘|所沢市 東狭山ケ丘|2-704-4-グランビュースクエア411|202.223.72.27|live|1.19|2026_11_08_US_TR_GB(bt***9)|CEDYNA FINANCIAL CORPORATION|JAPAN|JP
+1004890:
+External Order ID: 12108296
+4297690282569039|07/29|521|VISA|順子 長岡|user887@gmail.com||062-465-1979|308-7425|山形県|西石塚市|680 明美Knolls|67.157.6.18|live|1.26|2026_11_08_US_GB_CA(No accurate billing)(kev***n)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+989471:
+External Order ID: 12026885
+4413642106652292|10/29|393|VISA|Marilyn Stephens|marilyn.stephens8@me.com||8084634287|97007|OR|Beaverton|15200 SW Sparrow Loop 102|50.54.153.24|live|4.27|2026_10_25_US_CA_GB(zal***9)||UNITED STATES|US
+989332:
+External Order ID: 12026146
+5210120025510117|11/28|330|MASTERCARD|Ashley Blinco|ashleyblinco28@gmail.com||7402388525|43719|OH|Bethesda|214 maple Ave||live|2.02|2026_11_04_US_GB_FR(qua***u)|RAKUTEN CARD CO.,LTD.|JAPAN|JP
+989331:
+External Order ID: 12026145
+5208089024130140|07/28|886|MASTERCARD|Kole Swartz|mruniverse0713@gmail.com||2488543388|48197|MI|Ypsilanti|400 Elder St||live|2.02|2026_11_04_US_GB_FR(qua***u)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+989327:
+External Order ID: 12026122
+4413642900214117|12/31|708|VISA|Nell Hevelone|nthevelone@yahoo.com||7815529714|01803|MA|Burlington|26 Carey Avenue||live|2.59|2026_11_03_US_AU_UA(qua***u)||UNITED STATES|US
+985658:
+External Order ID: 12002420
+5279348526548199|02/27|562|MASTERCARD|Alison James|alisonmarie1995@gmail.com||4048256421|28204|NC|Charlotte|1805 Luther street||live|2.02|2026_11_04_US_GB_FR(qua***u)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+985545:
+External Order ID: 12002276
+4980004610654830|10/29|050|VISA|Samuel Hickman|nicoles49@outlook.jp||+81 90 9627 5003|14669|Alabama|Lopezfort|93262 Smith Well Apt. 865||live|0.78|2026_11_04_US_CA_MX(Har***n)|SUMITOMO MITSUI CARD CO., LTD.|JAPAN|JP
+985464:
+External Order ID: 12002192
+5171132985191066|10/29|983|MASTERCARD|Peter Anderson|petereandersongomez@yahoo.com||914-960-0013|10543|NY|Mamaroneck|315 Anita Lana||live|2.02|2026_11_04_US_GB_FR(qua***u)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+985380:
+External Order ID: 12002091
+4980018892941194|03/29|542|VISA|Juliana DiMeglio|jdimeglio42@gmail.com||4015336930|02889|RI|Warwick|20 Ithaca Street||live|1.44|2026_11_04_US_GB_FR(No accurate billing)(qua***u)|SUMITOMO MITSUI CARD CO., LTD.|JAPAN|JP
+981025:
+External Order ID: 11974050
+4413642105934576|03/30|663|VISA|Patty Dau|lornajo@hotmail.com||206-310-3032|99163|WA|Pullman|605 S Grand Ave. #K|69.239.107.131|live|4.27|2026_10_22_US_SE_BR(Dan***l)||UNITED STATES|US
+981021:
+External Order ID: 11973940
+4413647400025376|02/28|061|VISA|Eileen Johansen|eileenjo52@gmail.com||6604732337|65354|MO|Syracuse|11218 County Line Rd|172.59.229.72|live|4.27|2026_10_25_US_CA_GB(zal***9)||UNITED STATES|US
+980955:
+External Order ID: 11972294
+4413646577651287|04/30|616|VISA|Lisa Wright|lnbrenna@gmail.com||8305540548|78253|TX|San Antonio|13039 Panhandle Cv|207.193.234.223|live|5.28|2026_11_01_US_CA_GB(sta***1)||UNITED STATES|US
+978082:
+External Order ID: 11955056
+4297690255412720|08/31|165|VISA|Shova Shetthy|shovashetthy442@gmil.com||08017530450|345-0035|埼玉県|北葛飾郡杉戸町|内田 ２丁目 13-9内田団地403号|1.75.65.1|live|2.04|2026_10_31_IT_FR_DE(kkb***o)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+969282:
+External Order ID: 11908168
+5279262088574115|09/30|919|MASTERCARD|Teresa Croasmun|talaunee@yahoo.com||4352602199|84532|UT|Moab|2631 Desert Rd||live|2.04|2026_10_29_US_CA_GB(pay***y)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+962612:
+External Order ID: 11865354
+4980058930675776|04/27|689|VISA|真弓 坂本|mayumi4615fur@yahoo.co.jp||08039018061|870-0942|大分県|大分市|羽田 15-4 グランブルー1 101|180.189.255.161|live|1.80|2026_10_26_US_JP_ZA(kev***n)|SUMITOMO MITSUI CARD CO., LTD.|JAPAN|JP
+960742:
+External Order ID: 11852157
+4986102714221037|05/28|138|VISA|良二 藤掛|ryozy1115fj@gmail.com||09093558784|444-0316|愛知県|西尾市羽塚町林西|69番地6|202.243.79.43|live|1.80|2026_10_26_US_JP_ZA(kev***n)|MITSUBISHI UFJ FINANCIAL GROUP, INC.|JAPAN|JP
+957345:
+External Order ID: 11831514
+4980118011503493|04/29|781|VISA|拓 平山|hira.taku@ezweb.ne.jp||09036090489|880-0841|宮崎県|宮崎市|吉村町|121.105.202.15|live|1.80|2026_10_26_US_JP_ZA(kev***n)|SUMITOMO MITSUI CARD CO., LTD.|JAPAN|JP
+957344:
+External Order ID: 11831508
+5334912554495376|07/31|568|MASTERCARD|基 清水|motoi.4324@gmail.com||09051555954|536-0003|大阪府|大阪市|城東区 今福南 2-1-12|14.10.52.1|live|1.80|2026_10_26_US_JP_ZA(kev***n)|SUMITOMO MITSUI CARD COMPANY, LIMITED|JAPAN|JP
+951403:
+External Order ID: 11809385
+376134538513006|04/27|9758|AMERICAN EXPRESS|岩城 玲子|narihonoarihitoyume@icloud.com||08076149021|1940035|Oregon|町田市忠生|3-14-3セジュール天野203|210.20.84.64|live|1.80|2026_10_25_GB_CA_IT(Ace*****)|AMERICAN EXPRESS JAPAN (INFRASTRUCTURE)|JAPAN|JP
+951402:
+External Order ID: 11809377
+4534501576146090|12/26|390|VISA|RYUJI MIZUOKA|ars@arsdesign.jp||819064069361|7330033|Utah|広島|広島市西区観音本町1-15-14  エンドウビル201|126.253.33.7|live|1.92|2026_10_25_GB_CA_IT(Ace*****)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+950627:
+External Order ID: 11805000
+4541904587028110|02/28|515|VISA|George Moore|wolfwisdom64@gci.net||9073013052|99577|AK|EAGLE RIVER|18839 SECOND STREET||live|1.62|2026_10_22_US_CL_MY(Har***n)|CREDIT SAISON CO., LTD.|JAPAN|JP
+950549:
+External Order ID: 11804504
+4340050020235699|07/28|519|VISA|Winston Broadbell|wckbroadbell@gmail.com||2403839819|20874|MD|Germantown|20269 Waters Row Terr||live|1.62|2026_10_22_US_CL_MY(Har***n)|YJ CARD CORPORATION|JAPAN|JP
+947845:
+External Order ID: 11788392
+3586331819901047|11/29|836|JCB|大波 慶治|tururin.keiji.123ok@gmail.com||09015290059|0710473|Wisconsin|上川郡美瑛町新星|第5|14.9.210.224|live|1.46|2026_10_17_JP_GB_CA(Ace*****)||JAPAN|JP
+947844:
+External Order ID: 11788389
+379377005771006|02/29|6386|AMERICAN EXPRESS|YUKA TAKAYA Takaya|plutooo.yukaplu.ppp@icloud.com||08034971207|156-0057|District of Columbia|Setagaya|Kamikitazawa 4-16-1|49.109.7.36|live|1.46|2026_10_17_JP_GB_CA(Ace*****)||JAPAN|JP
+947585:
+External Order ID: 11786865
+3586333401081063|08/29|395|JCB|小山 英子|kekmsr1230@gmail.com||09019175011|5430052|Oregon|大阪市天王寺区大道|4-3-20-303|106.154.126.205|live|1.46|2026_10_17_JP_GB_CA(Ace*****)||JAPAN|JP
+942238:
+External Order ID: 11753731
+4980070517788211|02/27|014|VISA|後藤 航|千尋.長谷川@yahoo.com||070-7297-9424|624-8939|岡山県|新匠区|6278 太田Estates||live|1.80|2026_10_22_US_CL_MY(Har***n)|SUMITOMO MITSUI CARD CO., LTD.|JAPAN|JP
+940685:
+External Order ID: 11744793
+5279126564343719|07/27|699|MASTERCARD|Blay Kox|Kmlh1278@gmail.com||206124560|BR15NT|Western Cape|קרני שומרון|רחוב סייפן 10|31.46.117.233|live|2.04|2026_10_21_US_SE_FR(kkb***o)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+938515:
+External Order ID: 11730176
+376129936442006|03/28|7856|AMERICAN EXPRESS|Yamamoto Shin|siny0422@icloud.com||8109099950778|567-0012|Maine|Ibarakishi Higashioda|4-7-13-3|112.68.214.199|live|1.80|2026_10_21_AU_GB_CA(Ace*****)|ANA|JAPAN|JP
+935042:
+External Order ID: 11708868
+4413642137930113|10/30|761|VISA|MIGUEL ESTEBAN|migueles.808@gmail.com||+1 (909) 217-6926|57683|CA|Chino|13815 Magnolia Avenue suite c|47.181.87.110|live|2.88|2026_10_20_US(Ace*****)||UNITED STATES|US
+935038:
+External Order ID: 11708844
+4413642188101929|04/30|646|VISA|Ka Kei Warren|smartyk911@aol.com||14076204900|71001|FL|Lake Mary|654 Red Wing Dr|108.189.48.51|live|2.88|2026_10_20_US(Ace*****)||UNITED STATES|US
+934707:
+External Order ID: 11706539
+3542584437601067|08/29|425|JCB|高柿 健汰|takagaki0313@gmail.com||08045662696|5731173|New Hampshire|枚方市小倉町|メゾンドゥNAKAJO205号室|153.203.67.208|live|1.80|2026_10_18_GB_FR_IE(Ace*****)|JAL|JAPAN|JP
+934602:
+External Order ID: 11705880
+3540262906972002|03/27|063|JCB|宮下 将州|1987mm0392@gmail.com||08036603109|4418001|Utah|豊橋市野田町|野田町字野田１９５番地３|90.149.208.241|live|1.80|2026_10_18_GB_FR_IE(Ace*****)|UFJ|JAPAN|JP
+934182:
+External Order ID: 11701423
+4413600098528110|01/29|591|VISA|Asha Gabriel|asha@ashagabriel.com||19493866946|02190|CA|Newport Beach|419 Evening Star Lane|76.95.66.13|live|2.88|2026_10_19_US(Ace*****)||UNITED STATES|US
+934164:
+External Order ID: 11701269
+4122561006063214|10/28|627|VISA|大場はるな _ オオバハルナ|toy_parade1021@ezweb.ne.jp||09086877462|2130004|神奈川県|川崎市高津区諏訪|2-8-16 サンコーポ第3多摩川203||live|1.85|2026_10_11_US_CA_MY(pay***y)||JAPAN|JP
+934159:
+External Order ID: 11701262
+4122561009382223|12/26|796|VISA|森 美沙希|lawmisaki1217@gmail.com||09089942123|4328033|Illinois|浜松市中区海老塚|1-8-16セントラルステージパークホームズ704号|133.207.144.64|live|1.68|2026_10_17_JP_GB_CA(Ace*****)||JAPAN|JP
+934132:
+External Order ID: 11701005
+4413647400000213|01/28|952|VISA|Destiny Rodriguez|rlhjdm@aol.com||15736807359|65074|Missouri|Russellville|5623 Whispering Ln|104.153.220.136|live|4.27|2026_10_15_US_CA_SE(Dan***l)||UNITED STATES|US
+932954:
+External Order ID: 11691158
+3541042216822090|07/31|947|JCB|Allan Lorant|allan.lorant@gmail.com||080-6607-0911|330-0052|Maryland|Saitama-shi|Urawa-ku Motobuto 2-17-12|92.203.236.123|live|1.80|2026_10_17_JP_GB_CA(Ace*****)||JAPAN|JP
+932948:
+External Order ID: 11691133
+377784949549707|02/28|2817|AMERICAN EXPRESS|Kubo Megumi|megsueoka@me.com||080-6955-1515|461-0011|West Virginia|Nagoya|Shirakabe5-12 Shirakabe-Kondominiamu505|60.74.69.212|live|1.80|2026_10_18_GB_FR_IE(Ace*****)|CREDIT SAISON|JAPAN|JP
+932947:
+External Order ID: 11691130
+376134841312005|07/27|7015|AMERICAN EXPRESS|KAZUHITO YAMATO|kazuyamato@gmail.com||09034856235|658-0015|Indiana|Kobe|502 9-1-7   Motoyama minami Higashinada|14.13.132.33|live|1.80|2026_10_18_GB_FR_IE(Ace*****)|AMERICAN EXPRESS JAPAN (INFRASTRUCTURE)|JAPAN|JP
+930425:
+External Order ID: 11674586
+3541818007641041|06/28|260|JCB|takashi arai|taka07ar04boo@gmail.com||09014385883|2120055|Nebraska|川崎市幸区 南加瀬|南加瀬1- 16-9ベクエーム305|106.155.4.215|live|1.80|2026_10_18_GB_FR_IE(Ace*****)|JRJD|JAPAN|JP
+930422:
+External Order ID: 11674575
+376185993681001|09/27|0455|AMERICAN EXPRESS|セイタ トベ|soyokazehoney@gmail.com||09093469885|471-0034|Mississippi|豊田市|小坂本町3-86-1   サンシティ小坂本町３１３|115.36.245.41|live|1.80|2026_10_18_GB_FR_IE(Ace*****)|AMERICAN EXPRESS JAPAN (INFRASTRUCTURE)|JAPAN|JP
+930407:
+External Order ID: 11674532
+4122562005442391|11/30|196|VISA|Dominik Borger|dominikborger61@gmail.com||1772261672|63456|Hanau|Hanau|Eichendorffstraße 2|109.43.113.251|live|0.97|2026_08_30_GB_CA_JP(Cha***k)||JAPAN|JP
+928138:
+External Order ID: 11662722
+4413645936674121|05/31|733|VISA|Silvia  Rodriguez|Brytneymarmol@gmail.com||6575548084|79763|TX|Odessa|10519 w Luna vista|71.253.100.41|live|3.00|2026_10_17_US_AU_SE(tt1***9)||UNITED STATES|US
+925748:
+External Order ID: 11649221
+3541038116271065|01/28|034|JCB|中村亮太 ナカムラリョウタ|djryotajpn@docomo.ne.jp||08027482479|8950041|Ohio|薩摩川内市 隈之城町|215-4 1-11|1.73.13.170|live|1.80|2026_10_17_JP_GB_CA(Ace*****)||JAPAN|JP
+925725:
+External Order ID: 11649188
+3540453201151091|06/30|344|JCB|小圷 正木|qqwr8vn49@wing.ocn.ne.jp||09072767824|2891225|Arkansas|山武市沖渡|700－31|125.192.112.210|live|1.80|2026_10_17_JP_GB_CA(Ace*****)||JAPAN|JP
+925704:
+External Order ID: 11649165
+3542801907731079|01/33|201|JCB|藤本 正司|fusan_m@sky.plala.or.jp||09038658924|5220201|Maine|彦根市高宮町|1902|27.113.213.110|live|1.80|2026_10_17_JP_GB_CA(Ace*****)||JAPAN|JP
+925215:
+External Order ID: 11648247
+4413642136864214|08/30|173|VISA|Barbara Palangi|blpalangi@gmail.com||4133458233|01075|MA|South Hadley|5 N Sycamore Knolls|2601:19b:4201:1d00:6a0c:9bc9:e1da:d149|live|4.27|2026_10_11_US_SE_CA(dog***t)||UNITED STATES|US
+924935:
+External Order ID: 11647440
+4413640201311111|07/29|283|VISA|James Watson|yvonne.cummings5@aol.com||370-086-1420|98981|Indiana|Port Michael|48434 Stephanie Bridge||live|4.27|2026_10_13_US_MY_CA(ofg***9)||UNITED STATES|US
+924933:
+External Order ID: 11647438
+4413642172731657|08/31|805|VISA|Norma  Seanez|appleguybrian@gmail.com||+1 213-555-0198|10019|CA|New York 4192|5th Avenue 6ab08fa74eca7|70.238.163.126|live|3.00|2026_10_15_US_GB_CA(kkb***o)||UNITED STATES|US
+924802:
+External Order ID: 11647016
+3573697437931052|10/30|162|JCB|小泉 恵美|atom_19911007@yahoo.co.jp||09027797017|5016226|California|羽島市正木町三ツ柳|20|122.222.109.92|live|1.80|2026_10_16_JP_MY_UY(Ace*****)||JAPAN|JP
+924801:
+External Order ID: 11647014
+3540460730601025|02/31|095|JCB|陽一 高松|tdjytgml@gmail.com||09037632267|9218178|Arkansas|金沢市 寺地|2-21-5 ㈱トラベル・アイ|153.221.152.230|live|1.80|2026_10_16_JP_MY_UY(Ace*****)||JAPAN|JP
+924800:
+External Order ID: 11647011
+3540441329611179|06/29|088|JCB|金村昌樹 カネムラマサキ|ngsmc818@gmail.com||09086731207|4870013|District of Columbia|春日井市 高蔵寺町|3-86-2|1.75.246.191|live|1.80|2026_10_16_JP_MY_UY(Ace*****)||JAPAN|JP
+924799:
+External Order ID: 11647009
+3540476059141013|02/32|915|JCB|池田 陽一|ikeda1172@yahoo.co.jp||09077477927|9300983|Wisconsin|富山市常盤台|22-11GREENGABLEB208|153.186.36.216|live|1.80|2026_10_16_JP_MY_UY(Ace*****)||JAPAN|JP
+924464:
+External Order ID: 11644052
+5279252330180001|02/31|426|MASTERCARD|蓮 渡辺|frantzjeanlouis1@icloud.com||+812414443245|000-8204|KT|Uji|7112 5-chome||live|1.56|2026_10_16_US_CA_GB(pay***y)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+924462:
+External Order ID: 11644047
+4980092252465292|06/30|402|VISA|JenniferBronhard|jenbronhard@hotmail.com||3525851135|34614|Florida|WeekiWachee|13233KingfisherRd||live|1.56|2026_10_16_US_CA_GB(pay***y)|SUMITOMO MITSUI CARD CO., LTD.|JAPAN|JP
+920978:
+External Order ID: 11626610
+5580560912987070|07/30|970|MASTERCARD|Keith Mann|jrodriguez@gmail.com||090 2947 2213|56858|Georgia|West Bethville|8619 Perez Drive Suite 318||live|4.32|2026_10_13_US_MY_CA(ofg***9)|GMO AOZORA NET BANK, LTD.|JAPAN|JP
+919960:
+External Order ID: 11620172
+4594483150834317|09/28|921|VISA|S|user337@gmail.com||057-607-9788|654-2193|_ I h|ԭ|963  S  Stream|212.169.109.30|live|1.73|2026_10_12_US_ES_IT(kev***n)||JAPAN|JP
+919959:
+External Order ID: 11620165
+5208088830701078|06/28|564|MASTERCARD|լ|089-897-9199||BT| ͸ ɽ h|New Pearl|New Pearl|5604   Coves|user10@gmail.com|live|2.05|2026_10_12_US_ES_IT(kev***n)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+919944:
+External Order ID: 11619891
+4922640322262080|07/32|002|VISA|Richard Flores|vaughanchloe@outlook.jp||+81 90 1548 7736|51318|Kentucky|Andrewmouth|17645 Howard Pine||live|1.80|2026_10_13_US_IN_CR(Har***n)|SHIKOKU SHINKIN CARD CO., LTD.|JAPAN|JP
+919938:
+External Order ID: 11619779
+5208327596560173|02/31|449|MASTERCARD|雅子 貞長|406masako0406@ezweb.ne.jp||08062889797|7808086|高知県|高知市|20-2|115.31.27.16|live|2.04|2026_10_13_SA_IN_GB(kev***n)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+919937:
+External Order ID: 11619777
+5210120251840378|03/29|438|MASTERCARD|雅巳 柴田|m4a2t1y@icloud.com||09036226668|6150052|京都府|右京区|12-1 プリオーレ京都西院902|123.225.122.134|live|2.04|2026_10_13_SA_IN_GB(kev***n)|RAKUTEN CARD CO.,LTD.|JAPAN|JP
+919936:
+External Order ID: 11619776
+4980059451842977|11/29|518|VISA|之彦 眞部|manapi0802@yahoo.co.jp||09088716263|3501179|埼玉県|川越市かし野台|2-18-17|153.139.129.129|live|2.04|2026_10_13_SA_IN_GB(kev***n)|SUMITOMO MITSUI CARD CO., LTD.|JAPAN|JP
+919898:
+External Order ID: 11619277
+3573653241051017|12/28|171|JCB|今井響|舞.松尾@gmail.com||070-6023-9064|856-6962|岐阜県|南凛区|8811鈴木Pike|141.119.170.54|live|3.48|2026_10_14_US_IL_ID(Bro***e)||JAPAN|JP
+919877:
+External Order ID: 11619130
+4297710047310519|08/29|243|VISA|奈都望 吉岡|mzkm1990@yahoo.co.jp||09062096927|5550025|大阪府|西淀川区|姫里2-15-25-702|122.196.12.127|live|2.04|2026_10_13_SA_IN_GB(kev***n)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+912375:
+External Order ID: 11580287
+5210120054424420|05/27|714|MASTERCARD|Sato Aoi|eefo7x8nu@hotmail.com||+81-71-800-5840|912-5736|Moriguchi|Osaka|813 Chuo-dori||live|1.80|2026_10_13_US_CA_GB(pay***y)|RAKUTEN CARD CO.,LTD.|JAPAN|JP
+912374:
+External Order ID: 11580286
+4532280740597999|05/27|953|VISA|美咲 伊藤|.683@mail.com||+817738001765|528-6857|KT|Kyoto|6060 3-chome||live|1.80|2026_10_13_US_CA_GB(pay***y)||JAPAN|JP
+911956:
+External Order ID: 11577623
+4413642143528042|09/30|767|VISA|Andrea Carlin|acarlin08@gmail.com||8186740418|91913|CA|Chula Vista|1729 Ravenrock Ct||live|5.28|2026_10_11_US_CA_PE(kev***n)||UNITED STATES|US
+907756:
+External Order ID: 11556406
+4413642164601256|11/29|269|VISA|Soralla De los Santos|Katelynpuraj@gmail.com||5866120889|48307|MI|Rochester|1032 River Mist Dr|96.27.34.154|live|5.28|2026_10_11_US_CA_GB(Dan***l)||UNITED STATES|US
+906997:
+External Order ID: 11553074
+4413646704249120|07/29|751|VISA|Wallace Scranton|leakeh@gmail.com||2199298321|95117|CA|SAN JOSE|737 CRESTVIEW DR|172.59.161.202|live|4.27|2026_09_27_US_CA_IN(Dan***l)||UNITED STATES|US
+906733:
+External Order ID: 11550637
+4122562005193374|01/31|560|VISA|田邊　シルビア シルビア|mdanin@aol.com||08085878565|472-0011|愛知県|知立市|昭和6-1　知立団地61-402号|49.98.157.176,219.104.130.196|live|0.97|2026_08_30_GB_CA_JP(Cha***k)||JAPAN|JP
+905604:
+External Order ID: 11543848
+4413642170964722|12/30|447|VISA|Namyah Kenwee|msmayablooms@gmail.com||17022831068|29566|SC|Little River|477 Blissful Dr.|71.234.115.193|live|3.60|2026_10_12_US_SE_BR(ech***n)||UNITED STATES|US
+904559:
+External Order ID: 11536584
+4525810985587005|07/31|183|VISA|大関和磨 _ オオゼキカズマ|kazuma3387@gmail.com||07021517892|9590221|新潟県|燕市吉田西太田|252-4|193.114.25.82|live|2.04|2026_10_11_JP_US_GB(tt1***9)|JACCS CO., LTD.|JAPAN|JP
+900909:
+External Order ID: 11517361
+4413644400006118|08/27|857|VISA|James Blentlinger|jdb@blentlinger.com||4235807352|37377|Tennessee|Signal Mountain|701 Albert Rd|2a09:bac2:bab1:8c::e:354|live|4.75|2026_10_08_US_CA_GB(wan***8)||UNITED STATES|US
+900908:
+External Order ID: 11517360
+4413642109030447|06/31|131|VISA|Prish Porche|grigarm80@myyahoo.com||17472703854|91040|CA|Sunland|10126 parr ave|73.72.73.168|live|4.32|2026_10_09_US_SE_GB(ech***n)||UNITED STATES|US
+900906:
+External Order ID: 11517357
+4413643682047097|09/31|778|VISA|JUNGTSE TSAI|robel.gaetano@hotmail.com||+9914616938584|30048|新竹市|新竹市|新竹市中山路三段109號||live|2.92|2026_10_08_AR_SG_MX(Ale***n)||UNITED STATES|US
+882540:
+External Order ID: 11437806
+4413642108966088|12/29|812|VISA|Vivienne Clarke|vcjamaicamama@aol.com||7183122676|10467|NY|Bronx|3216 Decatur ave   1B|2607:fb90:fe8c:4427:b4db:ccd1:2e7f:db48|unknown|2.64|2026_10_07_US_CA_GB(zal***9)||UNITED STATES|US
+882539:
+External Order ID: 11437783
+4413646705720442|07/29|738|VISA|Joseph Falzone|thisiscrunchy@gmail.com||7702958861|75474|TX|QUINLAN|9405 red bird circle|69.41.91.225|unknown|2.14|2027_09_27_US_CA_IT(Dan***l)||UNITED STATES|US
+882538:
+External Order ID: 11437771
+4413646701584461|07/29|451|VISA|Morgan Hancock|leanna46@gmail.com||9549937583|43616|OH|Oregon|5536 Eagles Landing Dr|172.58.124.164|unknown|2.14|2027_09_27_US_CA_IT(Dan***l)||UNITED STATES|US
+882534:
+External Order ID: 11437592
+4413646702802581|07/29|815|VISA|John Dickson IV|nbussard@fmh.org||8476090361|21703|MD|Frederick|5594 Rivendell Pl|76.100.3.53|live|4.27|2026_09_24_US_GB_ES(Dan***l)||UNITED STATES|US
+880890:
+External Order ID: 11425610
+5210150111623268|08/28|872|MASTERCARD|Yvonne Bohan|ymb1929@yahoo.com||5202479173|85719|AZ|Tucson|3424 N Olsen Ave||live|1.56|2026_10_07_US_CA_GB(pay***y)|RAKUTEN CARD CO.,LTD.|JAPAN|JP
+880112:
+External Order ID: 11422288
+4413642126261702|09/30|952|VISA|Alicia Thatcher|ume0083@gmail.com||9169174817|95608|CA|Carmichael|6255 Meadowvista Drive|2601:204:f47e:ab00:34db:dcf:e7d5:b9f7|live|4.27|2026_09_27_US_CA_GB(zal***9)||UNITED STATES|US
+877273:
+External Order ID: 11407647
+4413642137059939|02/30|102|VISA|Debbie Learch|dlearch@comcst.net||8473700526|60010|IL|Barrington|130 S Ela Rd|73.168.71.154|live|4.27|2026_09_29_US_CA_SE(dog***t)||UNITED STATES|US
+872935:
+External Order ID: 11383216
+4413642195610086|12/29|319|VISA|Sheila Howard|sheilanhoward@icloud.com||2197302403|46307|Indiana|Crown Point|3100 W 133rd Ave.|2601:243:e100:2020:9065:bdbd:9e4:ffc2|live|3.96|2026_10_04_US_AU_ES(tt1***9)||UNITED STATES|US
+872930:
+External Order ID: 11383184
+4413642164010185|02/30|994|VISA|Enok Niki|lryals76@yahoo.com||5732192108|65202|MO|Columbia|2814 Blue Ridge Road|2607:fb90:3925:c20e:6809:ebbd:1ac3:25bd|live|2.14|2026_10_01_US_CA_SE(ech***n)||UNITED STATES|US
+872864:
+External Order ID: 11381659
+4297690242852442|06/29|549|VISA|岩崎 桜|愛子.竹内@gmail.com||070-7153-6994|421-3005|宮崎県|酒井市|498 杏Summit||live|1.56|2026_10_04_US_CA_GB(Har***n)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+867310:
+External Order ID: 11351900
+376185647692008|08/27|4792|AMERICAN EXPRESS|淳 堤|junburberrys2003@docomo.ne.jp||09067945577|3792114|Connecticut|前橋市上増田|1815-1|104.28.83.213|live|1.80|2026_10_04_AR_GB_JP(Ace*****)|AMERICAN EXPRESS JAPAN (INFRASTRUCTURE)|JAPAN|JP
+860887:
+External Order ID: 11321804
+376184997811003|05/27|9023|AMERICAN EXPRESS|高橋 健二|kenjimai62603030426@icloud.com||08018303619|9871102|Tennessee|石巻市 和渕|石巻市和渕字新中江５２－４|122.131.35.32|live|1.80|2026_10_01_CA_GB_ES(Ace*****)|AMERICAN EXPRESS JAPAN (INFRASTRUCTURE)|JAPAN|JP
+860886:
+External Order ID: 11321803
+376129207757009|11/27|6431|AMERICAN EXPRESS|JOHKO SAKAI|joonlinea9@gmail.com||819022006518|1660003|Michigan|ｽｷﾞﾅﾐｸ|Suginami-ku  Koenjiminami 3-58-4|124.45.193.7|live|1.80|2026_10_01_CA_GB_ES(Ace*****)|ANA|JAPAN|JP
+860885:
+External Order ID: 11321797
+5279109295591004|10/27|017|MASTERCARD|Francisco Von bertrab|vonbertrabf@gmail.com||9566649000|78503|TX|Mcallen|1800 S. Main St. 125-432||live|1.56|2026_10_02_US_GB_BR(snc***1)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+860884:
+External Order ID: 11321796
+4297690192883249|07/27|103|VISA|Jessica Webster|jwebster@coltregroup.com||4322703202|76528|TX|Gatesville|4130 FM 116||live|1.56|2026_10_02_US_GB_BR(snc***1)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+860816:
+External Order ID: 11321360
+4542861163941307|12/29|575|VISA|Willie Baker|angela.tran@icloud.com||090 0119 5793|73072|OK|Norman|833 Hawks Nest Dr||live|1.56|2026_10_02_US_CA_KR(ofg***9)|UC CARD CO., LTD.|JAPAN|JP
+860815:
+External Order ID: 11321358
+5208320887721091|07/30|578|MASTERCARD|Adam Sandoval|theodoregraham79@gmail.com||+81 90 4796 4273|33613|FL|Tampa|14705 Carnation Dr||live|1.56|2026_10_02_US_CA_KR(ofg***9)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+855308:
+External Order ID: 11296634
+376186675053006|10/27|3545|AMERICAN EXPRESS|白須雄太 シラスユウタ|oem203@gmail.com||08020315662|2300031|Illinois|横浜市鶴見区 平安町|2-1-13グレイス鶴見平安公園203号|203.153.65.253|live|1.80|2026_10_01_CA_GB_ES(Ace*****)|AMERICAN EXPRESS JAPAN (INFRASTRUCTURE)|JAPAN|JP
+848053:
+External Order ID: 11253513
+377784934783907|07/27|6752|AMERICAN EXPRESS|川地 龍太郎|r.kawaji@gold.megaegg.ne.jp||0829561930|7390414|New Mexico|廿日市市宮島口東|3丁目１７－２２|101.50.43.11|live|1.80|2026_09_29_SG_CA_GB(Ace*****)|CREDIT SAISON|JAPAN|JP
+848048:
+External Order ID: 11253446
+4297690118611609|04/29|929|VISA|Zita Frederic|yvonne_mramoa@yahoo.com||070-0039-2824|077-9970|AL|Heflin|4370 County Rd 75||live|1.56|2026_09_30_US_AR_TH(pay***y)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+847969:
+External Order ID: 11253287
+376173613731018|05/28|4946|AMERICAN EXPRESS|ABEL TOY|abeltoy@hey.com||818025566841|365-0064|Indiana|鴻巣市|赤見台２丁目２番２７ー３０４号   駅前プラザ|14.8.48.32|live|1.80|2026_09_30_GB_CA_ES(Ace*****)|AMERICAN EXPRESS JAPAN|JAPAN|JP
+840996:
+External Order ID: 11215741
+377784902157506|06/31|7253|AMERICAN EXPRESS|菊地 悠真|Robertwoodrud633@gmail.com||080-1119-2348|725-0009|兵庫県|北藤田村|94922 原田Plain||live|1.80|2026_09_28_CA_KR_CR(pay***y)|CREDIT SAISON|JAPAN|JP
+840995:
+External Order ID: 11215738
+377784589711013|07/27|0354|AMERICAN EXPRESS|MANAMI HINO|j133128@gmail.com||090-2915-0473|104-0061|New Jersey|Chuo City|Ginza6-14-10 Courtyard by Marriott Tokyo Ginza Hotel|113.43.43.38|live|1.80|2026_09_28_SG_GB_CA(Ace*****)|CREDIT SAISON|JAPAN|JP
+840909:
+External Order ID: 11214974
+4413642129725703|05/30|428|VISA|Leslie Herzlich-Sawyer|tsddesigngroup@gmail.com||+1 323 697 4498|90036-4186|US-CA|Los Angeles|635 South Detroit Street|99.115.53.68|unknown|2.64|2026_09_28_US_GB_BR(sta***1)||UNITED STATES|US
+836482:
+External Order ID: 11189826
+3541811223621012|04/27|698|JCB|RYUSUKE TAKAHASHI|ryup011@gmail.com||818037796471|146-5581|Delaware|Umeda|540 佐々木 Street|106.146.81.210|live|1.80|2026_09_28_SG_GB_CA(Ace*****)|JRJD|JAPAN|JP
+836374:
+External Order ID: 11189636
+3541039128591086|03/29|632|JCB|Takato Nagatsu|oresama1010@icloud.com||+818053099735|760-0068|Vermont|高松市|松島町  2|106.133.174.189|live|1.80|2026_09_28_SG_GB_CA(Ace*****)||JAPAN|JP
+835996:
+External Order ID: 11188962
+377784992123608|01/28|2172|AMERICAN EXPRESS|花岡孝幸 ハナオカ　タカユキ|mikurukarenrin@softbank.ne.jp||08043647900|1830014|Rhode Island|府中市 是政|1-16-6|150.246.156.110|live|1.80|2026_09_26_GB_IN_IT(Ace*****)|CREDIT SAISON|JAPAN|JP
+835984:
+External Order ID: 11188940
+376185235583007|07/27|0827|AMERICAN EXPRESS|高井悠雅 タカイユウガ|turbotmr2525@gmail.com||09063647198|4720001|California|知立市 八橋町|池下110 セルサス305号|60.141.177.78|live|1.80|2026_09_27_CA_GB_IT(Ace*****)|AMERICAN EXPRESS JAPAN (INFRASTRUCTURE)|JAPAN|JP
+835957:
+External Order ID: 11188817
+4413646700795670|08/29|414|VISA|Niya J Randolph|jonmarty@comcast.net||9252868366|94550|CA|Livermore|651 Wall St|172.71.159.214|live|4.27|2026_09_24_US_GB_ES(Dan***l)||UNITED STATES|US
+823915:
+External Order ID: 11120588
+3541039403772039|06/29|525|JCB|久保 智樹|tomoki.kubo.1954@docomo.ne.jp||09049990869|9010241|Utah|豊見城市豊見城|183番地8|153.156.100.15|unknown|0.90|2026_09_24_AU_GB_CA(Ace*****)||JAPAN|JP
+823911:
+External Order ID: 11120583
+3573717603131012|05/27|323|JCB|津久井和真 ツクイカズマ|gooninlast001@yahoo.co.jp||09057644914|1310046|District of Columbia|墨田区 京島|1-25-4 曳舟ダイヤモンドマンション 203|60.114.6.62|unknown|0.90|2026_09_24_AU_GB_CA(Ace*****)||JAPAN|JP
+823858:
+External Order ID: 11120458
+3541800448231194|07/28|432|JCB|田中 昌彦|pinmen21@gmail.com||0459815936|2270061|Montana|横浜市青葉区桜台|８番地8号|108.61.247.226|live|1.80|2026_09_24_AU_GB_CA(Ace*****)|JCB THE CLASS|JAPAN|JP
+823854:
+External Order ID: 11120454
+3541800130531042|08/28|275|JCB|優子 炭谷|yupyon.0417@gmail.com||09051579953|601-8424|Colorado|京都市|南区西九条川原城町90-1   メゾンNAKAMURA101|133.106.52.57|live|1.80|2026_09_24_AU_GB_CA(Ace*****)|JCB THE CLASS|JAPAN|JP
+823673:
+External Order ID: 11120120
+3541697531441171|09/31|254|JCB|MICHAEL BOWER|rishichaturvedi108@gmail.com||3088830710|60071|IL|Richmond|4500 Hill Road|166.181.86.7|unknown|1.44|2026_09_24_US_CA_GB(qua***u)|JAL CARD CLUB-A|JAPAN|JP
+823657:
+External Order ID: 11120107
+3540354361131008|10/27|438|JCB|Reinaldo Javier Fernández|javierfernandez0630@gmail.com||3057618060|33012|FL|Hialeah|601 W 30 St|76.233.83.36|unknown|1.44|2026_09_24_US_CA_GB(qua***u)|SAKURA TYPE SELECT|JAPAN|JP
+822033:
+External Order ID: 11112559
+377782430510808|11/27|8825|AMERICAN EXPRESS|雅光 笹舘|aristo38-1-2@docomo.ne.jp||09033622427|9870005|Montana|仙台市|北浦字蓮沼64-1|49.96.47.29|live|1.80|2026_09_23_GB_CO_CA(Ace*****)|CREDIT SAISON|JAPAN|JP
+822030:
+External Order ID: 11112556
+377784466267204|12/26|2401|AMERICAN EXPRESS|安田 正枝|m-yasu.14301@au.com||08067956577|2440842|Mississippi|横浜市栄区飯島町|527  飯島団地1-4-301|106.133.52.199|live|1.80|2026_09_23_GB_CO_CA(Ace*****)|CREDIT SAISON|JAPAN|JP
+822007:
+External Order ID: 11112507
+3573650610441118|08/27|457|JCB|諒介 田中|blueno1.aoiroichigo@gmail.com||08043163125|810-0022|New Hampshire|福岡市|中央区薬院1-8-5   チェントロジャルディーノ503|126.25.147.15|live|1.80|2026_09_23_GB_CO_CA(Ace*****)||JAPAN|JP
+822006:
+External Order ID: 11112505
+3573732612521046|09/29|924|JCB|藤原誠仁 フジワラセイジ|sfujiwara1979@gmail.com||09040109559|1140023|California|北区 滝野川|1-90-10 コーポ大和301|147.192.71.41|live|1.80|2026_09_23_GB_CO_CA(Ace*****)||JAPAN|JP
+816370:
+External Order ID: 11080937
+3540271344991052|11/26|075|JCB|Kay Culpepper|kayculpepper@aol.com||2293491931|31791|Ga|Albany|112 Northlake Dr|50.81.15.218|unknown|1.44|2026_09_22_US_GB_CA(qua***u)|MEIJI UNIVERSITY STUDENT|JAPAN|JP
+816368:
+External Order ID: 11080933
+4001421924842205|08/30|647|VISA|kadhim ali|kadhim280@hotmail.com||9413262501|34249|Florida|FL 34249|4297 Express Lane, Sarasota, FL 34249||live|1.68|2026_09_22_US_GB_AU(snc***1)|SONY BANK, INC.|JAPAN|JP
+812578:
+External Order ID: 11062834
+3587302000560529|04/30|476|JCB|斉藤 陽一|james-burnett42@gmail.com||+81 567122693|867-8793|長野県|いすみ市|山中新田281211||unknown|1.80|2026_09_20_US_AE_KR(Har***n)||JAPAN|JP
+812520:
+External Order ID: 11062533
+5296534506981083|04/27|274|MASTERCARD|William B Burden|brickerburden@hotmail.com||4178502001|64804|MO|Joplin|2405 East 29th Street||live|1.80|2026_09_21_US_AE_KR(snc***1)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+812214:
+External Order ID: 11058613
+4297720093639364|03/27|953|VISA|Rhonda Beasley|amanda_kelly80@outlook.jp||+81 90 4860 4324|89121|NV|Las Vegas|2747 Aarondavid Dr Apt D||live|1.80|2026_09_20_US_MY_GB(bt***9)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+812211:
+External Order ID: 11058607
+4980016421885585|04/31|436|VISA|Ziomara Valentin|.@yahoo.com||080-2933-1124|561-3693|NY|Patchogue|458 Clubhouse Dr building 27||live|1.56|2026_09_20_US_GB_CA(pay***y)|SUMITOMO MITSUI CARD CO., LTD.|JAPAN|JP
+812208:
+External Order ID: 11058604
+5279128474635556|01/29|494|MASTERCARD|Zadarius Rainey|Y.@hotmail.com||080-1734-4016|049-7078|FL|Sarasota|3143 Bernadette Ln||live|1.56|2026_09_20_US_GB_CA(pay***y)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+811988:
+External Order ID: 11056754
+5312914502556008|10/26|177|MASTERCARD|近藤 あすか|marisa-underwood@gmail.com||+81 539920702|187-5281|香川県|横浜市鶴見区|丸の内ＪＰタワー34720||live|1.80|2026_09_21_US_AE_KR(Hol**y)|JACCS CO., LTD.|JAPAN|JP
+808095:
+External Order ID: 11036918
+4624370246947779|10/26|594|VISA|Linda Starns|starnsl@att.net||(228) 282-3444|39047|MS|Brandon|Avalon Place Apt514|172.0.88.159|live|2.40|2026_09_20_US_CA_GB(qua***u)|MUFG BANK, LTD|JAPAN|JP
+803261:
+External Order ID: 11010397
+4566532246911085|10/27|255|VISA|Victor Heath|hudsonrobert1968@outlook.jp||090 2823 1476|31305|Vermont|Kevinland|33843 Jean Greens Apt. 474||live|1.46|2026_09_15_AR_FR_GB(ofg***9)|MITSUBISHI UFJ FINANCIAL GROUP, INC.|JAPAN|JP
+803244:
+External Order ID: 11010305
+5296530339391037|06/28|691|MASTERCARD|野口 花音|亮.宮本@yahoo.com||090-8171-3328|049-0912|神奈川県|池田区|883 福田Drive|93.229.123.126|live|1.40|2026_09_16_US_GB_CA(Bro***e)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+803228:
+External Order ID: 11010202
+4297690137339125|06/30|447|VISA|颯汰#そうた 淺川#あさかわ|sbednar@kutch.com||09012281255|8100002|null|福岡市中央区春吉|1-11-52||live|1.80|2026_09_19_US_GB_FR(fz**3)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+789578:
+External Order ID: 10932331
+4413642197235122|11/30|666|VISA|Abdullah Ali|aali1004@icloud.com||8782088482|16046|PA|Mars|602 Chilliwack Ln|24.154.124.159|live|4.27|2026_09_10_US_CA_BR(dog***t)||UNITED STATES|US
+789507:
+External Order ID: 10931834
+5283029349787917|12/30|038|MASTERCARD|Juan Rios|rafaela.castro@gmail.com||(09) 98076-2391|91659-515|Maranh?o|Pimenta|Estrada Benicio Andrade, 24||live|1.80|2026_09_15_AR_FR_GB(ofg***9)|UC CARD CO., LTD.|JAPAN|JP
+789504:
+External Order ID: 10931809
+3573745253581004|03/28|774|JCB|kensaku Iwamasa|Kitchenken0218@yahoo.co.jp||+818052585729|761-0303|North Dakota|高松市|六条町  1186|14.12.128.32|live|1.80|2026_09_16_IT_CA_GB(Ace*****)||JAPAN|JP
+789492:
+External Order ID: 10931655
+4986901547491075|07/27|567|VISA|伊藤 琴音|美桜.酒井@yahoo.com||090-9137-7114|731-8211|佐賀県|斉藤郡|7906 西村Branch|174.144.254.189|live|1.56|2026_09_16_US_GB_CA(Bro***e)|MITSUBISHI UFJ FINANCIAL GROUP, INC.|JAPAN|JP
+789491:
+External Order ID: 10931652
+4297690234309773|03/31|849|VISA|YUMIKO YAMAMOTO|Jorge6@gmail.com||504-374-7405|25662|JP|Klockofield|11622 First Avenue||live|1.80|2026_09_16_CA_MY_FR(pay***y)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+780900:
+External Order ID: 10877939
+4624370328278390|02/28|549|VISA|小林 惠津子|etsuko030303@gmail.com||08050968349|2440003|North Dakota|横浜市戸塚区戸塚町|2400-1-B-303|114.134.239.162|live|2.52|2026_09_14_GB_CA_FR(Ace*****)|MUFG BANK, LTD|JAPAN|JP
+780522:
+External Order ID: 10874827
+5302320015665934|11/26|001|MASTERCARD|株式会社プラマン 株式会社プラマン|shresthapraman@yahoo.co.jp||09099409574|4530016|Ohio|名古屋市中村区竹橋町|16–13|115.38.1.6|live|1.92|2026_09_14_GB_CA_FR(Ace*****)|SUMITOMO MITSUI CARD COMPANY, LIMITED|JAPAN|JP
+780516:
+External Order ID: 10874784
+376184722832001|05/27|9988|AMERICAN EXPRESS|KIMIHIRO MIZUTANI|kim1220@pd6.so-net.ne.jp||818053498142|532-0012|Connecticut|OSAKA CITY YODOGAWA-KU|2-10-1-203 KIKAWA-HIGASHI|119.231.12.86|live|1.80|2026_09_14_GB_CA_FR(Ace*****)|AMERICAN EXPRESS JAPAN (INFRASTRUCTURE)|JAPAN|JP
+780506:
+External Order ID: 10874706
+5296538061261013|07/28|773|MASTERCARD|Dana Golden|danagolden61@hotmail.com||(214) 536-7575|75243|TX|Dallas|9010 Clearwater Dr||live|1.32|2026_09_14_MY_CA_FR(pay***y)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+780505:
+External Order ID: 10874699
+4685200004496543|12/27|678|VISA|James Wilson|james.wilson678@outlook.com||+17170195240|10001|CA|New York|705 Cedar Ln||live|1.32|2026_09_14_MY_CA_FR(pay***y)|TOYOTA FINANCE CORPORATION|JAPAN|JP
+780465:
+External Order ID: 10874139
+4205119053006907|04/28|021|VISA|Mary Schmucker|marylouschmucker@gmail.com||+1 (806) 369-7425|79063|TX|Nazareth|P O Box 155|65.240.123.201|live|2.88|2026_09_13_US_JP_MY(qua***u)|AEON CREDIT SERVICE CO., LTD.|JAPAN|JP
+776226:
+External Order ID: 10849704
+379375180233008|07/28|1645|AMERICAN EXPRESS|千種 山本|shirokumasan.02@gmail.com||09042397519|4600008|名古屋市|名古屋市|愛知県名古屋市中区栄１丁目24-39 アル・ドゥ・6 902号|60.69.180.192|live|3.11|2026_07_20_JP_US_GB(dow***n)|AMERICAN EXPRESS COMPANY|UNITED STATES|US
+771636:
+External Order ID: 10823814
+5369710700161282|02/30|625|MASTERCARD|Soft bank|126.182.183.211||kamiizumi913@gmail.com|3230056|NA|Amanuma|414 Tough Row Hill Road||live|0.96|2026_09_12_IN_GB_CA(pay***y)|SBI SUMISHIN NET BANK, LTD.|JAPAN|JP
+767381:
+External Order ID: 10800609
+4708812016478377|11/31|372|VISA|みゆ 柴田|みゆ69@softbank.ne.jp||+81 81 5469 9058|20077|HY|練馬区|徳島県 練馬区 赤坂 30-7 丁目||live|0.96|2026_09_11_IN_GB_CA(pay***y)||JAPAN|JP
+767313:
+External Order ID: 10800253
+4708812623601825|07/31|905|VISA|槇拓也 _ マキタクヤ|m.t.y.1111@i.softbank.jp||08030548700|7300042|広島県|広島市中区国泰寺町|2丁目1-23-1011||live|0.96|2026_09_11_IN_GB_CA(pay***y)||JAPAN|JP
+757541:
+External Order ID: 10742065
+376181127112005|05/31|0313|AMERICAN EXPRESS|Sarah Brown|sarah.brown10@yahoo.com||+1 (618) 490-3652|60743|IL|Schaumburg|322 Maple Boulevard|144.222.161.65|live|2.88|2026_09_09_US_CA_GB(qua***u)|AMERICAN EXPRESS JAPAN (INFRASTRUCTURE)|JAPAN|JP
+739713:
+External Order ID: 10630495
+4525837363634315|10/26|374|VISA|RUI KIYOCHIKA|rui500@iCloud.com||7731106843|191-9779|Michigan|香取郡神崎町|987 渡辺 Street|49.98.60.83|live|1.44|2026_09_05_CA_GB_TR(Ace*****)|VJA CO.,LTD.|JAPAN|JP
+739712:
+External Order ID: 10630476
+4897892071361875|01/27|583|VISA|yuuki torikoshi|saki_kon@yahoo.co.jp||819042019060|3710846|Florida|前橋市|元総社町2514-8|110.133.180.127|live|2.88|2026_09_05_CA_GB_TR(Ace*****)|EPOS CARD CO., LTD.|JAPAN|JP
+739630:
+External Order ID: 10629765
+5279346991142001|10/26|594|MASTERCARD|HIDEYUKI MITSUI|mitsuigs@icloud.com||+819046033370|841-0026|Louisiana|鳥栖市|本鳥栖町  339|210.228.24.237|live|1.44|2026_09_05_CA_GB_TR(Ace*****)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+739629:
+External Order ID: 10629763
+377784917728507|01/27|1133|AMERICAN EXPRESS|hiroshi hashimoto|coolssm@yahoo.co.jp||818036654115|4650012|Oregon|名古屋市名東区文教台|1-825 ﾌﾞﾙｰｻﾝﾃ横地305|126.205.91.171|live|1.80|2026_09_05_CA_GB_TR(Ace*****)|CREDIT SAISON|JAPAN|JP
+739520:
+External Order ID: 10629015
+4297690169867126|10/26|057|VISA|柴田 紗季|jg0maptjdgj0@docomo.ne.jp||09053223829|3140145|New Hampshire|神栖市平泉東|2丁目65-202|118.8.217.143|live|1.44|2026_09_05_CA_GB_TR(Ace*****)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+739519:
+External Order ID: 10629004
+4980190000824784|10/26|858|VISA|DAICHI NOGAMI|daichi.401@gmail.com||818015022411|5640041|Vermont|大阪府|吹田市泉町4ｰ1ｰ3|1.73.1.103|live|1.44|2026_09_05_CA_GB_TR(Ace*****)|SUMITOMO MITSUI CARD CO., LTD.|JAPAN|JP
+739486:
+External Order ID: 10628884
+4297690201982131|10/26|565|VISA|治隆 近藤|harutakajp@gmail.com||09087311235|5110244|Washington|員弁郡東員町 大木|929-2|218.219.221.241|live|1.44|2026_09_05_CA_GB_TR(Ace*****)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+739485:
+External Order ID: 10628882
+3573741241061167|10/26|138|JCB|Okimura Megumi|meg54321ok@ybb.ne.jp||+81-144-35-3200|0530033|Arkansas|苫小牧市 木場町|3-2-11 パ-クハイツオクダIII 102号室|60.120.76.5|live|0.96|2026_09_05_CA_GB_TR(Ace*****)||JAPAN|JP
+726169:
+External Order ID: 10552572
+377788437702900|04/29|4555|AMERICAN EXPRESS|Susjenid Rivera|riveralaboys@gmail.com||7873541749|00926|san juan|san juan|418 Ave 65 Infantería|24.42.47.195|live|1.26|2026_08_30_GB_CA_JP(Cha***k)|TAKASHIMAYA|JAPAN|JP
+725266:
+External Order ID: 10543892
+4297690049720438|02/28|183|VISA|Jasper Mitchell|jaquelin61@brown.com||+1147652298445|49054-6471|Kanetown|Kanetown|469 Ebert Curve||live|1.56|2026_08_31_US_AE_KR(mog***k)|RAKUTEN CARD CO., LTD.|JAPAN|JP
+721911:
+External Order ID: 10525863
+4649676600076620|12/28|372|VISA|Elizabeth Swanson|matthews1914@yahoo.co.jp||090 0872 7538|89990|Wisconsin|New Marc|9568 Hobbs Grove Suite 551||live|1.20|2026_09_01_CA_MY_GB(ofg***9)||JAPAN|JP
+708381:
+External Order ID: 10436327
+4046930044367346|09/27|825|VISA|UPSIDER MEMBER|hiroyaohba@gmail.com||0616831481|95140|FR|Garges-lès-Gonesse|2 Rue des  Noisetiers|138.199.22.142|live|1.92|2026_08_29_NL_GB_FR(ful***l)||JAPAN|JP
+708380:
+External Order ID: 10436294
+3551014344832025|12/27|138|JCB|勇希 大久保|ookubo0091@icloud.com||+81 080-1256-9139|〒116-0001|Illinois|荒川区|ＪＰ-１３ 町屋５-１８-２ 浅野ビル 305|133.200.162.128|live|1.80|2026_08_29_SG_CA_JP(Ace*****)||JAPAN|JP
+707725:
+External Order ID: 10431228
+3540344899861051|09/26|000|JCB|TOMOYA KAYANO|kayano.tomoya154@icloud.com||07044157541|176-0012|Illinois|練馬区|豊玉北5-32-7   ガーラ・ステーション練馬 801号室|153.242.124.17|live|0.96|2026_08_29_SG_CA_JP(Ace*****)|EITT|JAPAN|JP
+707715:
+External Order ID: 10431159
+4708812805876443|11/30|378|VISA|Katherine Bravo|joa.bravo2017@gmail.com||8623801349|06776|CT|New Milford|5 Mountain View Ave||live|1.68|2026_08_29_US_MX_CL(pay***y)||JAPAN|JP
+704243:
+External Order ID: 10416354
+4534091542348004|09/26|414|VISA|上村 美紀|mi.qu_10cute.wq-_-pw.8.ln_8@yahoo.ne.jp||09042675914|4610040|Alabama|名古屋市東区矢田|4-22-10|60.135.186.49|live|1.44|2026_08_28_CA_FR_GB(Ace*****)|MITSUBISHI UFJ NICOS CO., LTD.|JAPAN|JP
+704242:
+External Order ID: 10416313
+4980018968590867|09/26|340|VISA|SEIYO KURITA|niwatako@gmail.com||818032454357|224-0032|Utah|横浜市|都筑区茅ケ崎中央41番8-605号|114.69.35.118|live|1.44|2026_08_28_CA_FR_GB(Ace*****)|SUMITOMO MITSUI CARD CO., LTD.|JAPAN|JP
+704225:
+External Order ID: 10416034
+376133629355004|06/27|0995|AMERICAN EXPRESS|Amber Hughes|meyersgail@yahoo.co.jp||+81 90 9404 4753|06570|Ohio|West Ryan|45230 Dean Coves||live|2.92|2026_08_22_US_GB_JP(bt***9)|AMERICAN EXPRESS JAPAN (INFRASTRUCTURE)|JAPAN|JP
+703701:
+External Order ID: 10410089
+4685173246483183|10/30|597|VISA|公子 山崎|my.family.de.ni.tuzuke@gmail.com||09074755006|860-0059|熊本県|熊本市|西区 野中 ３丁目2-27-2|203.135.233.181|live|2.33|2026_08_23_GB_IN_SA(qua***u)|TOYOTA FINANCE CORPORATION|JAPAN|JP
+702728:
+External Order ID: 10401946
+376177960312017|06/27|5068|AMERICAN EXPRESS|Carol Kennedy|gina_morales@yahoo.co.jp||+81 90 6857 9970|68452|Kansas|Reidborough|0419 Jennifer Camp||live|2.88|2026_08_27_US_AR_CA(bt***9)|AMERICAN EXPRESS JAPAN (INFRASTRUCTURE)|JAPAN|JP
+700254:
+External Order ID: 10389953
+377784907432201|10/26|9397|AMERICAN EXPRESS|岩崎 勝成|katsu.san.0710@docomo.ne.jp||09014463676|5203242|Pennsylvania|湖南市菩提寺|330-844|126.122.206.180|live|1.20|2026_08_27_CA_GB_MV(Ace*****)|CREDIT SAISON|JAPAN|JP
+700234:
+External Order ID: 10389880
+3540441401901076|06/29|407|JCB|Kensuke Sato|k09024186455@gmail.com||09024186455|9500132|South Carolina|新潟市江南区 砂岡|4-4-24|101.203.9.162|live|1.80|2026_08_27_CA_GB_MV(Ace*****)||JAPAN|JP
