@@ -52,7 +52,7 @@ export function CardDetailSheet({
             <div className="flex items-center gap-3">
               <BrandLogo brand={card.brand} className="h-8 w-12" />
               <div>
-                <p className="font-mono text-sm tracking-wide text-slate-100">
+                <p className="font-mono text-sm tracking-wide text-slate-100 tabular-nums">
                   {maskCardNumber(card.card_no)}
                 </p>
                 <p className="text-xs text-slate-400">
@@ -63,10 +63,10 @@ export function CardDetailSheet({
             <button
               type="button"
               onClick={onClose}
-              className="rounded-full p-2 text-slate-400 transition hover:bg-white/10 hover:text-white"
+              className="rounded-full p-2 text-slate-400 transition-colors hover:bg-white/10 hover:text-white"
               aria-label="閉じる"
             >
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
                 <path d="M18 6 6 18M6 6l12 12" />
               </svg>
             </button>
@@ -74,7 +74,7 @@ export function CardDetailSheet({
         </div>
 
         <div className="px-5">
-          <div className="mt-2 flex items-center justify-between rounded-2xl bg-slate-950/50 px-4 py-3 ring-1 ring-white/5">
+          <div className="mt-2 flex items-center justify-between rounded-xl bg-slate-950/50 px-4 py-3 ring-1 ring-white/5">
             <div>
               <p className="text-[11px] text-slate-500">カードステータス</p>
               <div className="mt-1">
@@ -84,13 +84,13 @@ export function CardDetailSheet({
             <button
               type="button"
               onClick={() => setStatusOpen(true)}
-              className="rounded-xl bg-slate-800 px-3.5 py-2 text-xs font-semibold text-slate-100 ring-1 ring-white/10 transition hover:bg-slate-700 active:scale-95"
+              className="rounded-lg bg-slate-800 px-3 py-2 text-xs font-medium text-slate-100 ring-1 ring-white/10 transition-colors hover:bg-slate-700 active:scale-95"
             >
               ステータス変更
             </button>
           </div>
 
-          <div className="mt-4 rounded-2xl bg-slate-950/50 px-4 ring-1 ring-white/5">
+          <div className="mt-4 rounded-xl bg-slate-950/50 px-4 ring-1 ring-white/5">
             <SensitiveRow
               label="カード番号"
               value={card.card_no}
@@ -105,7 +105,7 @@ export function CardDetailSheet({
             <DetailRow label="メモ" value={card.memo} />
           </div>
 
-          <div className="mt-4 rounded-2xl bg-slate-950/50 px-4 ring-1 ring-white/5">
+          <div className="mt-4 rounded-xl bg-slate-950/50 px-4 ring-1 ring-white/5">
             <DetailRow label="ブランド" value={card.brand} />
             <DetailRow label="取引ステータス" value={card.status} />
             <DetailRow label="発行会社" value={card.issuer} />
@@ -119,9 +119,9 @@ export function CardDetailSheet({
             <DetailRow label="登録日時" value={formatDateTime(card.created_at)} />
           </div>
 
-          <div className="mt-4 rounded-2xl bg-slate-950/50 px-4 py-3 ring-1 ring-white/5">
+          <div className="mt-4 rounded-xl bg-slate-950/50 px-4 py-3 ring-1 ring-white/5">
             <div className="mb-2 flex items-center justify-between">
-              <p className="text-xs font-semibold text-slate-300">ステータス履歴</p>
+              <p className="text-xs font-medium text-slate-300">ステータス履歴</p>
               <span className="text-[10px] text-slate-500">{history.length}件</span>
             </div>
             {historyLoading ? (
@@ -152,9 +152,9 @@ export function CardDetailSheet({
             <button
               type="button"
               onClick={() => onEdit(card)}
-              className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-indigo-500 py-3 text-sm font-semibold text-white transition hover:bg-indigo-400 active:scale-[0.99]"
+              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-slate-100 py-3 text-sm font-medium text-slate-900 transition-colors hover:bg-white active:scale-[0.99]"
             >
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
                 <path d="M12 20h9" />
                 <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z" />
               </svg>
@@ -163,7 +163,7 @@ export function CardDetailSheet({
             <button
               type="button"
               onClick={() => setConfirming(true)}
-              className="flex items-center justify-center gap-2 rounded-xl bg-slate-800 px-4 py-3 text-sm font-semibold text-rose-300 ring-1 ring-white/10 transition hover:bg-slate-700 active:scale-[0.99]"
+              className="flex items-center justify-center gap-2 rounded-lg bg-slate-800 px-4 py-3 text-sm font-medium text-rose-300 ring-1 ring-white/10 transition-colors hover:bg-slate-700 active:scale-[0.99]"
             >
               削除
             </button>
@@ -177,14 +177,14 @@ export function CardDetailSheet({
                   type="button"
                   onClick={handleDelete}
                   disabled={deleting}
-                  className="flex-1 rounded-lg bg-rose-500 py-2 text-xs font-semibold text-white transition hover:bg-rose-400 disabled:opacity-60"
+                  className="flex-1 rounded-lg bg-rose-500 py-2 text-xs font-medium text-white transition-colors hover:bg-rose-400 disabled:opacity-60"
                 >
                   {deleting ? '削除中…' : '削除する'}
                 </button>
                 <button
                   type="button"
                   onClick={() => setConfirming(false)}
-                  className="flex-1 rounded-lg bg-slate-700 py-2 text-xs font-semibold text-slate-200"
+                  className="flex-1 rounded-lg bg-slate-700 py-2 text-xs font-medium text-slate-200"
                 >
                   キャンセル
                 </button>

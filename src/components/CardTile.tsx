@@ -21,7 +21,7 @@ export function CardTile({ card, onClick }: CardTileProps) {
     <button
       type="button"
       onClick={onClick}
-      className="grid w-full grid-cols-[7rem_2.25rem_minmax(0,1fr)_auto] items-center gap-2 overflow-hidden rounded-xl bg-gradient-to-r from-slate-800/90 to-slate-900 px-3 py-3 text-left ring-1 ring-white/10 transition active:scale-[0.99] hover:ring-white/20"
+      className="grid w-full grid-cols-[7rem_2.25rem_minmax(0,1fr)_auto] items-center gap-2 overflow-hidden rounded-lg bg-slate-900 px-3 py-3 text-left ring-1 ring-white/10 transition-colors hover:bg-slate-800/70 hover:ring-white/20 active:scale-[0.99]"
     >
       <StatusBadge
         status={card.card_status}
@@ -31,11 +31,11 @@ export function CardTile({ card, onClick }: CardTileProps) {
 
       <BrandLogo brand={card.brand} className="h-6 w-9 shrink-0" />
 
-      <span className="truncate whitespace-nowrap font-mono text-[13px] tracking-wide text-slate-100">
+      <span className="truncate whitespace-nowrap font-mono text-[13px] tracking-wide text-slate-100 tabular-nums">
         {maskCardNumber(card.card_no)}
       </span>
 
-      <span className={`shrink-0 whitespace-nowrap text-[11px] ${expiryClass}`}>
+      <span className={`shrink-0 whitespace-nowrap text-[11px] tabular-nums ${expiryClass}`}>
         {formatExpiry(card.expiry_month, card.expiry_year)}
       </span>
     </button>

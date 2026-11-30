@@ -13,7 +13,7 @@ interface CardFormProps {
 }
 
 const inputClass =
-  'w-full rounded-xl border border-white/10 bg-slate-950/60 px-3.5 py-2.5 text-sm text-white outline-none transition focus:border-indigo-400/60 focus:ring-2 focus:ring-indigo-500/20'
+  'w-full rounded-lg border border-white/10 bg-slate-950/60 px-3 py-2.5 text-sm text-white outline-none transition-colors focus:border-slate-400/60 focus:ring-2 focus:ring-slate-400/15'
 const labelClass = 'mb-1 block text-xs text-slate-400'
 
 export function CardForm({ initial, onClose, onSubmit }: CardFormProps) {
@@ -81,14 +81,14 @@ export function CardForm({ initial, onClose, onSubmit }: CardFormProps) {
         className="sheet-panel relative max-h-[92svh] w-full max-w-md overflow-y-auto rounded-t-3xl bg-slate-900 p-5 pb-8 ring-1 ring-white/10 sm:rounded-3xl"
       >
         <div className="mb-4 flex items-center justify-between">
-          <h2 className="text-base font-semibold text-white">{initial ? 'カードを編集' : 'カードを追加'}</h2>
+          <h2 className="text-base font-medium text-white">{initial ? 'カードを編集' : 'カードを追加'}</h2>
           <button
             type="button"
             onClick={onClose}
-            className="rounded-full p-2 text-slate-400 transition hover:bg-white/10 hover:text-white"
+            className="rounded-full p-2 text-slate-400 transition-colors hover:bg-white/10 hover:text-white"
             aria-label="閉じる"
           >
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
               <path d="M18 6 6 18M6 6l12 12" />
             </svg>
           </button>
@@ -103,7 +103,7 @@ export function CardForm({ initial, onClose, onSubmit }: CardFormProps) {
               inputMode="numeric"
               autoComplete="off"
               placeholder="4111 1111 1111 1111"
-              className={`${inputClass} font-mono`}
+              className={`${inputClass} font-mono tabular-nums`}
               required
             />
           </div>
@@ -199,14 +199,14 @@ export function CardForm({ initial, onClose, onSubmit }: CardFormProps) {
           <button
             type="button"
             onClick={onClose}
-            className="flex-1 rounded-xl bg-slate-800 py-3 text-sm font-semibold text-slate-200 ring-1 ring-white/10 transition hover:bg-slate-700"
+            className="flex-1 rounded-lg bg-slate-800 py-3 text-sm font-medium text-slate-200 ring-1 ring-white/10 transition-colors hover:bg-slate-700"
           >
             キャンセル
           </button>
           <button
             type="submit"
             disabled={saving}
-            className="flex-1 rounded-xl bg-indigo-500 py-3 text-sm font-semibold text-white transition hover:bg-indigo-400 active:scale-[0.99] disabled:opacity-60"
+            className="flex-1 rounded-lg bg-slate-100 py-3 text-sm font-medium text-slate-900 transition-colors hover:bg-white active:scale-[0.99] disabled:opacity-60"
           >
             {saving ? '保存中…' : '保存'}
           </button>

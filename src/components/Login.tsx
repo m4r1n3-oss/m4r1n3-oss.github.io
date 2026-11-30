@@ -35,16 +35,16 @@ export function Login({ onSignIn, onSignUp }: LoginProps) {
   }
 
   return (
-    <div className="flex min-h-svh items-center justify-center bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 px-5 py-10">
+    <div className="flex min-h-svh items-center justify-center bg-slate-950 px-5 py-10">
       <div className="w-full max-w-sm">
         <div className="mb-8 text-center">
-          <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-indigo-500/15 ring-1 ring-indigo-400/30">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#a5b4fc" strokeWidth="1.8">
+          <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-xl bg-slate-800 ring-1 ring-white/10">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#cbd5e1" strokeWidth="1.5">
               <rect x="2" y="5" width="20" height="14" rx="2.5" />
               <path d="M2 10h20" />
             </svg>
           </div>
-          <h1 className="text-xl font-semibold text-white">カード管理</h1>
+          <h1 className="text-xl font-medium text-white">カード管理</h1>
           <p className="mt-1 text-sm text-slate-400">社内クレジットカードの管理ツール</p>
         </div>
 
@@ -60,7 +60,7 @@ export function Login({ onSignIn, onSignUp }: LoginProps) {
               autoComplete="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full rounded-xl border border-white/10 bg-slate-950/60 px-3.5 py-2.5 text-sm text-white outline-none transition focus:border-indigo-400/60 focus:ring-2 focus:ring-indigo-500/20"
+              className="w-full rounded-lg border border-white/10 bg-slate-950/60 px-3 py-2.5 text-sm text-white outline-none transition-colors focus:border-slate-400/60 focus:ring-2 focus:ring-slate-400/15"
               placeholder="you@example.com"
             />
           </div>
@@ -73,7 +73,7 @@ export function Login({ onSignIn, onSignUp }: LoginProps) {
               autoComplete={mode === 'signin' ? 'current-password' : 'new-password'}
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full rounded-xl border border-white/10 bg-slate-950/60 px-3.5 py-2.5 text-sm text-white outline-none transition focus:border-indigo-400/60 focus:ring-2 focus:ring-indigo-500/20"
+              className="w-full rounded-lg border border-white/10 bg-slate-950/60 px-3 py-2.5 text-sm text-white outline-none transition-colors focus:border-slate-400/60 focus:ring-2 focus:ring-slate-400/15"
               placeholder="6文字以上"
             />
           </div>
@@ -88,7 +88,7 @@ export function Login({ onSignIn, onSignUp }: LoginProps) {
           <button
             type="submit"
             disabled={submitting}
-            className="w-full rounded-xl bg-indigo-500 py-2.5 text-sm font-semibold text-white transition hover:bg-indigo-400 active:scale-[0.99] disabled:opacity-60"
+            className="w-full rounded-lg bg-slate-100 py-2.5 text-sm font-medium text-slate-900 transition-colors hover:bg-white active:scale-[0.99] disabled:opacity-60"
           >
             {submitting ? '処理中…' : mode === 'signin' ? 'ログイン' : '新規登録'}
           </button>
@@ -100,7 +100,7 @@ export function Login({ onSignIn, onSignUp }: LoginProps) {
               setError(null)
               setMessage(null)
             }}
-            className="w-full py-1 text-center text-xs text-slate-400 transition hover:text-slate-200"
+            className="w-full py-1 text-center text-xs text-slate-400 transition-colors hover:text-slate-200"
           >
             {mode === 'signin' ? 'アカウントをお持ちでない方はこちら' : 'ログインへ戻る'}
           </button>

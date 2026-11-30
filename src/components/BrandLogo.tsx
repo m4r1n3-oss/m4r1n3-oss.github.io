@@ -50,7 +50,7 @@ export function BrandLogo({ brand, className = '' }: BrandLogoProps) {
     default:
       return (
         <div className={`${base} bg-slate-700`}>
-          <span className="text-[8px] font-semibold text-slate-200">CARD</span>
+          <span className="text-[8px] font-medium text-slate-200">CARD</span>
         </div>
       )
   }

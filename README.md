@@ -121,3 +121,7 @@ External Order ID: 12529631
 - カード番号は先頭6桁＋末尾4桁を一覧表示（Visa/MC/JCB=16桁、AMEX=15桁）
 - 同一カード番号は既存データと重複判定し、スキップ／上書きを選択可能
 - ファイル内の重複は後勝ちで 1 件に統合
+
+## クレジット
+
+UI の整理に [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)) を使用（CC BY 4.0）。スキルは `.opencode/skills/unslop` に同梱。

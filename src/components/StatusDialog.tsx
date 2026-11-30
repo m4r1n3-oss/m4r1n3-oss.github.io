@@ -37,14 +37,14 @@ export function StatusDialog({ currentStatus, onClose, onSubmit }: StatusDialogP
       <div className="absolute inset-0 bg-black/60 backdrop-blur-sm" onClick={onClose} />
       <div className="sheet-panel relative w-full max-w-md overflow-y-auto rounded-t-3xl bg-slate-900 p-5 pb-8 ring-1 ring-white/10 sm:rounded-3xl">
         <div className="mb-4 flex items-center justify-between">
-          <h2 className="text-base font-semibold text-white">ステータス変更</h2>
+          <h2 className="text-base font-medium text-white">ステータス変更</h2>
           <button
             type="button"
             onClick={onClose}
-            className="rounded-full p-2 text-slate-400 transition hover:bg-white/10 hover:text-white"
+            className="rounded-full p-2 text-slate-400 transition-colors hover:bg-white/10 hover:text-white"
             aria-label="閉じる"
           >
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
               <path d="M18 6 6 18M6 6l12 12" />
             </svg>
           </button>
@@ -59,15 +59,15 @@ export function StatusDialog({ currentStatus, onClose, onSubmit }: StatusDialogP
                 key={opt.value}
                 type="button"
                 onClick={() => setSelected(opt.value)}
-                className={`flex items-center justify-between rounded-xl px-4 py-3 text-left text-sm ring-1 transition ${
+                className={`flex items-center justify-between rounded-lg px-4 py-3 text-left text-sm ring-1 transition-colors ${
                   active
-                    ? 'bg-indigo-500/15 text-white ring-indigo-400/40'
-                    : 'bg-slate-950/50 text-slate-300 ring-white/5 hover:bg-slate-950/80'
+                    ? 'bg-slate-800 text-white ring-slate-500/40'
+                    : 'bg-slate-950/50 text-slate-300 ring-white/5 hover:bg-slate-900'
                 }`}
               >
                 <span>{formatStatusWithDate(opt.value, today)}</span>
                 <span
-                  className={`inline-flex items-center rounded-full px-2 py-0.5 text-[10px] ring-1 ${STATUS_BADGE_CLASS[STATUS_TONE[opt.value]]}`}
+                  className={`inline-flex items-center rounded-md px-2 py-0.5 text-[10px] ring-1 ${STATUS_BADGE_CLASS[STATUS_TONE[opt.value]]}`}
                 >
                   {active ? '選択中' : ''}
                 </span>
@@ -83,7 +83,7 @@ export function StatusDialog({ currentStatus, onClose, onSubmit }: StatusDialogP
             onChange={(e) => setNote(e.target.value)}
             rows={2}
             placeholder="例: 電話で利用停止を確認"
-            className="w-full resize-none rounded-xl border border-white/10 bg-slate-950/60 px-3.5 py-2.5 text-sm text-white outline-none transition focus:border-indigo-400/60 focus:ring-2 focus:ring-indigo-500/20"
+            className="w-full resize-none rounded-lg border border-white/10 bg-slate-950/60 px-3 py-2.5 text-sm text-white outline-none transition-colors focus:border-slate-400/60 focus:ring-2 focus:ring-slate-400/15"
           />
         </div>
 
@@ -95,7 +95,7 @@ export function StatusDialog({ currentStatus, onClose, onSubmit }: StatusDialogP
           <button
             type="button"
             onClick={onClose}
-            className="flex-1 rounded-xl bg-slate-800 py-3 text-sm font-semibold text-slate-200 ring-1 ring-white/10 transition hover:bg-slate-700"
+            className="flex-1 rounded-lg bg-slate-800 py-3 text-sm font-medium text-slate-200 ring-1 ring-white/10 transition-colors hover:bg-slate-700"
           >
             キャンセル
           </button>
@@ -103,7 +103,7 @@ export function StatusDialog({ currentStatus, onClose, onSubmit }: StatusDialogP
             type="button"
             onClick={handleSubmit}
             disabled={saving || !selected}
-            className="flex-1 rounded-xl bg-indigo-500 py-3 text-sm font-semibold text-white transition hover:bg-indigo-400 active:scale-[0.99] disabled:opacity-60"
+            className="flex-1 rounded-lg bg-slate-100 py-3 text-sm font-medium text-slate-900 transition-colors hover:bg-white active:scale-[0.99] disabled:opacity-60"
           >
             {saving ? '更新中…' : '更新'}
           </button>
